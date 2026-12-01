@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Padel Racket Finder — Groshkov Padel</title>
-<meta name="description" content="Izbor padel reketa za 1 minut: 7 pitanja, 3 reketa od trenera Vlada Groškova i cene u prodavnicama u Srbiji. Подбор падел-ракетки за 1 минуту.">
+<meta name="description" content="Izbor padel reketa za 1 minut: 7 pitanja, 3 reketa za tvoju igru i cene u prodavnicama u Srbiji. Подбор падел-ракетки за 1 минуту.">
 <meta name="theme-color" content="#0B1F33">
 <meta property="og:title" content="Padel Racket Finder — Groshkov Padel">
 <meta property="og:description" content="7 pitanja → 3 reketa za tvoju igru, sa cenama u Srbiji.">
@@ -69,8 +69,6 @@ h1 em{font-style:normal;color:var(--ball)}
 .trust li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ball)}
 .hero-art{position:relative;display:flex;justify-content:center}
 .hero-art svg{width:100%;max-width:340px;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
-.coach-tag{position:absolute;left:0;bottom:8%;background:#fff;color:var(--ink);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);font-size:13px;line-height:1.35;max-width:220px}
-.coach-tag b{display:block;font-family:var(--head);font-size:13px}
 
 /* how it works */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:-36px auto 56px;position:relative;z-index:1}
@@ -135,12 +133,9 @@ h1 em{font-style:normal;color:var(--ball)}
 .over{color:var(--warn);font-weight:800;font-size:12.5px}
 .card .btn{width:100%;padding:13px 18px;font-size:15px}
 .empty{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
-.cta{margin-top:28px;background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
-.cta h3{margin:0 0 4px;font-family:var(--head);font-size:20px}
-.cta p{margin:0;color:#C9D6E3}
 .res-actions{display:flex;flex-wrap:wrap;gap:10px}
 .res-actions .btn{padding:10px 18px;font-size:14px}
-.note{margin-top:18px;color:var(--muted);font-size:13px}
+.note{margin-top:28px;color:var(--muted);font-size:13px}
 
 footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
@@ -203,7 +198,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
           <circle cx="246" cy="292" r="30" fill="#DFFF4F"/>
           <path d="M222 274c14 10 14 30 0 40M270 274c-14 10-14 30 0 40" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>
         </svg>
-        <div class="coach-tag"><b data-t="coachName"></b><span data-t="coachRole"></span></div>
       </div>
     </div>
   </section>
@@ -235,10 +229,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
     </div>
     <ul class="profile" id="profile"></ul>
     <div id="cards"></div>
-    <div class="cta">
-      <div><h3 data-t="ctaTitle"></h3><p data-t="ctaText"></p></div>
-      <a class="btn btn-ball" href="https://instagram.com/groshkov.padel" target="_blank" rel="noopener" data-t="ctaBtn"></a>
-    </div>
     <p class="note" data-t="note"></p>
   </div>
 </main>
@@ -314,20 +304,18 @@ const DATA = {
    ============================================================ */
 const T = {
   ru: {
-    eyebrow: "Подбор от тренера",
+    eyebrow: "Падел · Сербия",
     h1: "Найди свою <em>падел-ракетку</em> за 1 минуту",
-    lead: "7 вопросов о твоей игре — и 3 ракетки, которые подойдут именно тебе. С объяснением тренера и ценами в магазинах Сербии.",
-    start: "Подобрать ракетку", trust1: "Тренер, 1-я лига Сербии · FIP", trust2: "Цены в RSD", trust3: "Бесплатно, без регистрации",
-    coachName: "Влад Грошков", coachRole: "тренер Groshkov Padel, Белград",
+    lead: "7 вопросов о твоей игре — и 3 ракетки, которые подойдут именно тебе. С ценами в магазинах Сербии.",
+    start: "Подобрать ракетку", trust1: "1 минута, 7 вопросов", trust2: "Цены в RSD", trust3: "Бесплатно, без регистрации",
     s1t: "Ответь на 7 вопросов", s1p: "Уровень, стиль, сторона, рука, вес, жёсткость и бюджет.",
-    s2t: "Получи топ-3", s2p: "Скоринг по оценкам тренера: мощь, контроль, манёвренность, комфорт, свит-спот.",
+    s2t: "Получи топ-3", s2p: "Сравниваем ракетки по 5 параметрам: мощь, контроль, манёвренность, комфорт, свит-спот.",
     s3t: "Купи в Сербии", s3p: "Минимальная цена и куда идти за ракеткой.",
     of: "из", resEyebrow: "Твой подбор", resTitle: "3 ракетки под твою игру", restart: "Пройти заново",
     rank: ["Лучший выбор", "Вариант №2", "Вариант №3"], match: "совпад.",
-    why: "Комментарий тренера", from: "от", buy: "Где купить", overBudget: "выше бюджета",
+    why: "Почему подходит", from: "от", buy: "Где купить", overBudget: "выше бюджета",
     priceNote: (d, s) => `мин. цена · ${s} · ${d}`,
-    empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или напиши Владу — подберём лично.",
-    ctaTitle: "Сомневаешься между вариантами?", ctaText: "Напиши Владу в Instagram — разберём твою игру и дадим потестить ракетки на корте.", ctaBtn: "Написать в Instagram",
+    empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или изменить ответы.",
     note: "Бета-версия: характеристики, оценки и цены пока примерные и будут уточнены.",
     rating: { power: "Мощь", control: "Контроль", maneuver: "Манёвр", comfort: "Комфорт", sweetSpot: "Свит-спот" },
     shape: { round: "Круглая", teardrop: "Капля", diamond: "Диамант" },
@@ -361,20 +349,18 @@ const T = {
     }
   },
   sr: {
-    eyebrow: "Izbor od trenera",
+    eyebrow: "Padel · Srbija",
     h1: "Pronađi svoj <em>padel reket</em> za 1 minut",
-    lead: "7 pitanja o tvojoj igri — i 3 reketa koja odgovaraju baš tebi. Sa objašnjenjem trenera i cenama u prodavnicama u Srbiji.",
-    start: "Izaberi reket", trust1: "Trener, 1. liga Srbije · FIP", trust2: "Cene u RSD", trust3: "Besplatno, bez registracije",
-    coachName: "Vlad Groškov", coachRole: "trener Groshkov Padel, Beograd",
+    lead: "7 pitanja o tvojoj igri — i 3 reketa koja odgovaraju baš tebi. Sa cenama u prodavnicama u Srbiji.",
+    start: "Izaberi reket", trust1: "1 minut, 7 pitanja", trust2: "Cene u RSD", trust3: "Besplatno, bez registracije",
     s1t: "Odgovori na 7 pitanja", s1p: "Nivo, stil, strana, ruka, težina, tvrdoća i budžet.",
-    s2t: "Dobij top 3", s2p: "Ocene trenera: snaga, kontrola, manevar, udobnost, sweet spot.",
+    s2t: "Dobij top 3", s2p: "Poredimo rekete po 5 parametara: snaga, kontrola, manevar, udobnost, sweet spot.",
     s3t: "Kupi u Srbiji", s3p: "Najniža cena i gde da kupiš reket.",
     of: "od", resEyebrow: "Tvoj izbor", resTitle: "3 reketa za tvoju igru", restart: "Ponovi kviz",
     rank: ["Najbolji izbor", "Opcija br. 2", "Opcija br. 3"], match: "poklap.",
-    why: "Komentar trenera", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
+    why: "Zašto odgovara", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
     priceNote: (d, s) => `najniža cena · ${s} · ${d}`,
-    empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili piši Vladu — izabraćemo lično.",
-    ctaTitle: "Dvoumiš se između opcija?", ctaText: "Piši Vladu na Instagramu — analiziraćemo tvoju igru i daćemo ti da testiraš rekete na terenu.", ctaBtn: "Piši na Instagramu",
+    empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili druge odgovore.",
     note: "Beta verzija: karakteristike, ocene i cene su za sada okvirne i biće precizirane.",
     rating: { power: "Snaga", control: "Kontrola", maneuver: "Manevar", comfort: "Udobnost", sweetSpot: "Sweet spot" },
     shape: { round: "Okrugli", teardrop: "Kap", diamond: "Dijamant" },
