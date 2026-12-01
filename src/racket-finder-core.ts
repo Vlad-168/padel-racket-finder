@@ -21,6 +21,7 @@ export interface Racket {
   ratings: Ratings;
   minLevel: 1 | 2 | 3 | 4;
   why: Record<Lang, string>;
+  image?: string; // e.g. img/rackets/<id>.webp
 }
 
 export interface Shop {

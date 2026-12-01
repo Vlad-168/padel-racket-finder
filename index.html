@@ -122,6 +122,10 @@ h1 em{font-style:normal;color:var(--terra-hi)}
 .match{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;text-align:center;background:conic-gradient(var(--terra-hi) calc(var(--p)*1%),rgba(255,255,255,.14) 0)}
 .match span{width:52px;height:52px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:800 16px/1 var(--head)}
 .match small{display:block;font:700 9px/1 var(--body);color:var(--on-dark);margin-top:2px;letter-spacing:.04em}
+.media{position:relative;height:210px;background:linear-gradient(180deg,#EFE8D6,#F7F2E6);display:grid;place-items:center;overflow:hidden}
+.media img{max-width:88%;max-height:190px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(39,39,87,.18))}
+.media svg{height:178px;width:auto}
+.media .soon{position:absolute;right:10px;bottom:10px;background:rgba(255,253,248,.85);color:var(--muted);font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
 .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:16px;flex:1}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{background:var(--paper);border-radius:8px;padding:4px 9px;font-size:12.5px;font-weight:700;color:var(--ink-2)}
@@ -245,6 +249,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   </div>
 </footer>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="rk-holes" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2" fill="#272757" opacity=".35"/></pattern>
+    <linearGradient id="rk-face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E35336"/><stop offset="1" stop-color="#B53A22"/></linearGradient>
+  </defs>
+</svg>
 <script>
 /* ============================================================
    DATA — demo. Prices: eponuda.com minimums; specs and ratings are APPROXIMATE.
@@ -319,7 +329,7 @@ const T = {
     of: "из", resEyebrow: "Твой подбор", resTitle: "3 ракетки под твою игру", restart: "Пройти заново",
     rank: ["Лучший выбор", "Вариант №2", "Вариант №3"], match: "совпад.",
     why: "Почему подходит", from: "от", buy: "Где купить", overBudget: "выше бюджета",
-    priceNote: (d, s, n) => `мин. цена${n ? ` · в ${n} магазинах` : ""} · ${s} · ${d}`, preorder: "предзаказ",
+    priceNote: (d, s, n) => `мин. цена${n ? ` · в ${n} магазинах` : ""} · ${s} · ${d}`, preorder: "предзаказ", photoSoon: "фото скоро",
     empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или изменить ответы.",
     note: "Бета-версия: характеристики и оценки ракеток пока примерные. Цены — минимальные на eponuda.com на дату проверки.",
     rating: { power: "Мощь", control: "Контроль", maneuver: "Манёвр", comfort: "Комфорт", sweetSpot: "Свит-спот" },
@@ -364,7 +374,7 @@ const T = {
     of: "od", resEyebrow: "Tvoj izbor", resTitle: "3 reketa za tvoju igru", restart: "Ponovi kviz",
     rank: ["Najbolji izbor", "Opcija br. 2", "Opcija br. 3"], match: "poklap.",
     why: "Zašto odgovara", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
-    priceNote: (d, s, n) => `najniža cena${n ? ` · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : ""} · ${s} · ${d}`, preorder: "prednarudžbina",
+    priceNote: (d, s, n) => `najniža cena${n ? ` · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : ""} · ${s} · ${d}`, preorder: "prednarudžbina", photoSoon: "fotografija uskoro",
     empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili druge odgovore.",
     note: "Beta verzija: karakteristike i ocene reketa su za sada okvirne. Cene su najniže na eponuda.com na dan provere.",
     rating: { power: "Snaga", control: "Kontrola", maneuver: "Manevar", comfort: "Udobnost", sweetSpot: "Sweet spot" },
@@ -514,6 +524,35 @@ function renderQuestion(animate = true) {
   }));
 }
 
+/* Racket photo, or a shape silhouette until a photo is added.
+   Photos: put files in img/rackets/<id>.webp (transparent or light background, ~800px tall)
+   and set `image: "img/rackets/<id>.webp"` on the racket in DATA. */
+const SHAPE_PATH = {
+  round:    "M60 8C94 8 112 36 112 72C112 108 90 136 66 142H54C30 136 8 108 8 72C8 36 26 8 60 8Z",
+  teardrop: "M60 6C98 6 114 40 110 76C106 112 84 136 66 142H54C36 136 14 112 10 76C6 40 22 6 60 6Z",
+  diamond:  "M60 4Q76 6 98 34Q114 56 110 84Q104 118 66 142H54Q16 118 10 84Q6 56 22 34Q44 6 60 4Z"
+};
+function silhouette(shape) {
+  const d = SHAPE_PATH[shape] || SHAPE_PATH.teardrop;
+  return `<svg viewBox="0 0 120 192" aria-hidden="true">
+    <path d="${d}" fill="url(#rk-face)" stroke="#FFFDF8" stroke-width="4"/>
+    <path d="${d}" fill="url(#rk-holes)" transform="translate(60 74) scale(.78) translate(-60 -74)"/>
+    <rect x="52" y="138" width="16" height="52" rx="6" fill="#272757"/>
+    <rect x="52" y="160" width="16" height="30" rx="6" fill="#98A869"/>
+  </svg>`;
+}
+function media(r, L) {
+  const fallback = `${silhouette(r.shape)}<span class="soon">${esc(L.photoSoon)}</span>`;
+  if (!r.image) return `<div class="media">${fallback}</div>`;
+  return `<div class="media"><img src="${esc(r.image)}" alt="${esc(r.brand + " " + r.model)}" loading="lazy" decoding="async" data-shape="${esc(r.shape)}"></div>`;
+}
+// A photo that fails to load falls back to the silhouette.
+document.addEventListener("error", e => {
+  const img = e.target;
+  if (img.tagName === "IMG" && img.parentNode && img.parentNode.classList.contains("media"))
+    img.parentNode.innerHTML = `${silhouette(img.dataset.shape)}<span class="soon">${esc(T[lang].photoSoon)}</span>`;
+}, true);
+
 function renderResults() {
   const L = T[lang], a = answers;
   const c = L.chip;
@@ -533,6 +572,7 @@ function renderResults() {
         <div><div class="rank">${esc(L.rank[i])}</div><h3>${esc(r.model)}</h3><div class="brand-name">${esc(r.brand)}${r.year ? ` · ${r.year}` : ""}</div></div>
         <div class="match" style="--p:${m.score}"><span><div>${m.score}<small>${esc(L.match)}</small></div></span></div>
       </div>
+      ${media(r, L)}
       <div class="card-body">
         <div class="chips">
           <span class="chip">${esc(L.shape[r.shape])}</span><span class="chip">${esc(L.balance[r.balance])}</span>
