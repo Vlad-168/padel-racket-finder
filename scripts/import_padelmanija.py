@@ -6,7 +6,12 @@
   Existing rackets are never overwritten, so Vlad's manual edits are safe.
 - data/offers.json  : all PadelManija offers are REPLACED with fresh prices / stock / links.
 
-Usage:  python3 scripts/import_padelmanija.py [--all]
+- --images: downloads the first product photo for rackets without one into img/rackets/<id>.webp
+  (white background trimmed, max 640 px tall) and sets image + imageCredit. Product photos belong to
+  the shop/brand: keep imageCredit, and get PadelManija's permission (B2B). To drop them all, remove
+  rackets' fields where imageCredit == "PadelManija" and delete the files.
+
+Usage:  python3 scripts/import_padelmanija.py [--all] [--images]
         --all  also add out-of-stock models (default: only models in stock here or at another shop)
 """
 import json
@@ -160,8 +165,30 @@ def why(lang, raw_shape, shape, balance, core, core_name, surface, w):
     return s
 
 
+IMG_DIR = ROOT / "img" / "rackets"
+
+
+def save_photo(url, rid):
+    """Download, trim white margins, resize, save as WebP. Returns the site-relative path."""
+    import io
+    from PIL import Image, ImageChops  # pip install pillow
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        im = Image.open(io.BytesIO(r.read())).convert("RGB")
+    bg = Image.new("RGB", im.size, (255, 255, 255))
+    box = ImageChops.difference(im, bg).convert("L").point(lambda v: 255 if v > 12 else 0).getbbox()
+    if box:
+        im = im.crop(box)
+    if im.height > 640:
+        im = im.resize((round(im.width * 640 / im.height), 640), Image.LANCZOS)
+    IMG_DIR.mkdir(parents=True, exist_ok=True)
+    im.save(IMG_DIR / f"{rid}.webp", "WEBP", quality=82, method=6)
+    return f"img/rackets/{rid}.webp"
+
+
 def main():
     add_all = "--all" in sys.argv
+    images = "--images" in sys.argv
     today = date.today().isoformat()
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     offers = json.loads(OFFERS.read_text(encoding="utf-8"))
@@ -207,6 +234,14 @@ def main():
             })
             known.add(rid)
             added += 1
+        if images and rid in known and p.get("images"):
+            racket = next(r for r in catalog["rackets"] if r["id"] == rid)
+            if not racket.get("image"):
+                try:
+                    racket["image"] = save_photo(p["images"][0]["src"], rid)
+                    racket["imageCredit"] = "PadelManija"
+                except Exception as e:  # keep going; the site shows a silhouette instead
+                    print("photo failed:", rid, e)
         if rid in known:
             new_offers.append({"racketId": rid, "shopId": SHOP_ID, "priceRsd": price,
                                "inStock": bool(p["is_in_stock"]), "url": p["permalink"], "checkedAt": today})

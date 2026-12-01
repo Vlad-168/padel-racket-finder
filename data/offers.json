@@ -235,6 +235,14 @@
   {
    "racketId": "siux-fenix-pro-5-2025",
    "shopId": "padelmanija",
+   "priceRsd": 27999,
+   "inStock": false,
+   "url": "https://padelmanija.rs/padel/siux-fenix-pro-5-2025-leo-augsburger/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "siux-fenix-pro-5-2025",
+   "shopId": "padelmanija",
    "priceRsd": 28000,
    "inStock": true,
    "url": "https://padelmanija.rs/padel/siux-fenix-pro-5-2025-alex-chozas/",

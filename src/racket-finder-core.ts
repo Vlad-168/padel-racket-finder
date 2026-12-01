@@ -22,6 +22,7 @@ export interface Racket {
   minLevel: 1 | 2 | 3 | 4;
   why: Record<Lang, string>;
   image?: string; // e.g. img/rackets/<id>.webp
+  imageCredit?: string; // photo source, shown on the card
   draft?: boolean; // ratings/why not yet reviewed by Vlad
   source?: string; // where specs came from: "padelmanija", "manual"
 }

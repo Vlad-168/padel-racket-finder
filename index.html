@@ -123,7 +123,7 @@ h1 em{font-style:normal;color:var(--terra-hi)}
 .match span{width:52px;height:52px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:800 16px/1 var(--head)}
 .match small{display:block;font:700 9px/1 var(--body);color:var(--on-dark);margin-top:2px;letter-spacing:.04em}
 .media{position:relative;height:210px;background:linear-gradient(180deg,#EFE8D6,#F7F2E6);display:grid;place-items:center;overflow:hidden}
-.media img{max-width:88%;max-height:190px;object-fit:contain;filter:drop-shadow(0 10px 14px rgba(39,39,87,.18))}
+.media img{max-width:88%;max-height:186px;object-fit:contain;mix-blend-mode:multiply}
 .media svg{height:178px;width:auto}
 .media .soon{position:absolute;right:10px;bottom:10px;background:rgba(255,253,248,.85);color:var(--muted);font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
 .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:16px;flex:1}
@@ -280,7 +280,7 @@ const T = {
     of: "из", resEyebrow: "Твой подбор", resTitle: "3 ракетки под твою игру", restart: "Пройти заново",
     rank: ["Лучший выбор", "Вариант №2", "Вариант №3"], match: "совпад.",
     why: "Почему подходит", from: "от", buy: "Где купить", overBudget: "выше бюджета",
-    priceNote: (d, s, n) => `${n ? `мин. цена · в ${n} магазинах` : "цена"} · ${s} · ${d}`, preorder: "предзаказ", photoSoon: "фото скоро",
+    priceNote: (d, s, n) => `${n ? `мин. цена · в ${n} магазинах` : "цена"} · ${s} · ${d}`, preorder: "предзаказ", photoSoon: "фото скоро", photoBy: "фото:",
     empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или изменить ответы.",
     note: "Бета-версия: характеристики и оценки ракеток пока примерные. Цены — из PadelManija и eponuda.com на дату проверки.",
     rating: { power: "Мощь", control: "Контроль", maneuver: "Манёвр", comfort: "Комфорт", sweetSpot: "Свит-спот" },
@@ -325,7 +325,7 @@ const T = {
     of: "od", resEyebrow: "Tvoj izbor", resTitle: "3 reketa za tvoju igru", restart: "Ponovi kviz",
     rank: ["Najbolji izbor", "Opcija br. 2", "Opcija br. 3"], match: "poklap.",
     why: "Zašto odgovara", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
-    priceNote: (d, s, n) => `${n ? `najniža cena · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : "cena"} · ${s} · ${d}`, preorder: "prednarudžbina", photoSoon: "fotografija uskoro",
+    priceNote: (d, s, n) => `${n ? `najniža cena · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : "cena"} · ${s} · ${d}`, preorder: "prednarudžbina", photoSoon: "fotografija uskoro", photoBy: "foto:",
     empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili druge odgovore.",
     note: "Beta verzija: karakteristike i ocene reketa su za sada okvirne. Cene su iz PadelManije i sa eponuda.com na dan provere.",
     rating: { power: "Snaga", control: "Kontrola", maneuver: "Manevar", comfort: "Udobnost", sweetSpot: "Sweet spot" },
@@ -495,7 +495,8 @@ function silhouette(shape) {
 function media(r, L) {
   const fallback = `${silhouette(r.shape)}<span class="soon">${esc(L.photoSoon)}</span>`;
   if (!r.image) return `<div class="media">${fallback}</div>`;
-  return `<div class="media"><img src="${esc(r.image)}" alt="${esc(r.brand + " " + r.model)}" loading="lazy" decoding="async" data-shape="${esc(r.shape)}"></div>`;
+  const credit = r.imageCredit ? `<span class="soon">${esc(L.photoBy)} ${esc(r.imageCredit)}</span>` : "";
+  return `<div class="media"><img src="${esc(r.image)}" alt="${esc(r.brand + " " + r.model)}" loading="lazy" decoding="async" data-shape="${esc(r.shape)}">${credit}</div>`;
 }
 // A photo that fails to load falls back to the silhouette.
 document.addEventListener("error", e => {

@@ -126,7 +126,9 @@
     "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft), površina Polyglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-nitro-control-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-nitro-woman-2027",
@@ -154,7 +156,9 @@
     "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft), površina Polyglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-nitro-woman-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-ventus-hybrid-12k-lite-2027",
@@ -182,7 +186,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Carbon. Balans snage i kontrole — odgovara većini stilova. Lakši — brz na mreži."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-ventus-hybrid-12k-lite-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-genius-attack-12k-alum-xtrem-2027",
@@ -210,7 +216,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Alum Xtrem carbon. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-genius-attack-12k-alum-xtrem-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-ventus-control-3k-2027",
@@ -238,7 +246,9 @@
     "sr": "Okrugli oblik, nizak balans, jezgro srednje tvrdoće (HR3 Black EVA), površina 3K Carbon. Oprašta greške i pomaže da lopta ostane u igri."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-ventus-control-3k-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-ventus-control-12k-2027",
@@ -266,7 +276,9 @@
     "sr": "Okrugli oblik, nizak balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Carbon. Oprašta greške i pomaže da lopta ostane u igri."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-ventus-control-12k-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-ml10-pro-cup-coorp-2027",
@@ -294,7 +306,9 @@
     "sr": "Okrugli oblik, nizak balans, meko jezgro (HR3), površina Silver Fiberglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-ml10-pro-cup-coorp-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "head-coello-pro-2026",
@@ -322,7 +336,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Power Foam), površina Carbon Hybrid. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/head-coello-pro-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "head-extreme-motion-2026",
@@ -350,7 +366,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Power Foam), površina UD Carbon / medium rough surface. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/head-extreme-motion-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-genius-12k-alum-xtrem-2027",
@@ -378,7 +396,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Alum Xtrem carbon. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-genius-12k-alum-xtrem-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-genius-18k-alum-2027",
@@ -406,7 +426,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 18K Alum Carbon. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-genius-18k-alum-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-hack-05-2027",
@@ -434,7 +456,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina TriCarbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-hack-05-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-vertex-05-hybrid-2027",
@@ -462,7 +486,9 @@
     "sr": "Hibridni oblik, srednji balans, jezgro srednje tvrdoće (MultiEVA), površina Xtend Carbon 12K, Top Spin rough. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-vertex-05-hybrid-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-vertex-05-2027",
@@ -490,7 +516,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina Xtend Carbon 12K. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-vertex-05-2027.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-indiga-control-2025",
@@ -518,7 +546,9 @@
     "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft), površina Polyglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-indiga-control-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "adidas-metalbone-reserve-edt-2026",
@@ -546,7 +576,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (EVA Soft Performance), površina Carbon Aluminized 16K. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/adidas-metalbone-reserve-edt-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-at10-genius-18k-2024",
@@ -574,7 +606,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina Carbon 18K. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-at10-genius-18k-2024.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-at10-genius-attack-12k-alum-xtrem-2026",
@@ -602,7 +636,9 @@
     "sr": "Dijamant, visok balans, tvrdo jezgro (Kern Black Eva), površina 12K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-at10-genius-attack-12k-alum-xtrem-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "adidas-metalbone-carbon-3-5-2026",
@@ -630,7 +666,9 @@
     "sr": "Dijamant, visok balans, meko jezgro (EVA Soft Performance), površina Carbon 6K. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/adidas-metalbone-carbon-3-5-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "siux-electra-st5-pro-2026",
@@ -658,7 +696,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (EVA Medium Hard), površina 12K Carbon. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/siux-electra-st5-pro-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "siux-fenix-pro-5-2025",
@@ -686,7 +726,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Kern Black Eva), površina 24K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/siux-fenix-pro-5-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-at10-genius-18k-alum-2026",
@@ -714,7 +756,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 18K Alum Carbon. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-at10-genius-18k-alum-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "nox-at10-genius-12k-alum-xtrem-2026",
@@ -742,7 +786,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (HR3 Black EVA), površina 12K Alum Xtrem carbon. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/nox-at10-genius-12k-alum-xtrem-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "head-speed-team-2025",
@@ -770,7 +816,9 @@
     "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (Power Foam), površina Fiberglass. Balans snage i kontrole — odgovara većini stilova."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/head-speed-team-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "wilson-defy-v1-2025",
@@ -798,7 +846,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Power Foam), površina 3K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/wilson-defy-v1-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "wilson-bela-pro-v3-2025",
@@ -826,7 +876,9 @@
     "sr": "Dijamant, visok balans, tvrdo jezgro (Firm EVA), površina 24K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/wilson-bela-pro-v3-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "siux-fenix-elite-5-2025",
@@ -854,7 +906,9 @@
     "sr": "Dijamant, visok balans, tvrdo jezgro (EVA Hard), površina 12K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/siux-fenix-elite-5-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-hack-04-hybrid-2025",
@@ -882,7 +936,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina TriCarbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-hack-04-hybrid-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-pearl-2026",
@@ -910,7 +966,9 @@
     "sr": "Dijamant, srednji balans, meko jezgro (MultiEVA), površina Fibrix. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-pearl-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "adidas-metalbone-carbon-ctrl-3-4-2025",
@@ -938,7 +996,9 @@
     "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft Performance), površina Carbon 6K. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/adidas-metalbone-carbon-ctrl-3-4-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "adidas-metalbone-carbon-3-4-2025",
@@ -966,7 +1026,9 @@
     "sr": "Dijamant, visok balans, meko jezgro (EVA Soft Performance), površina Carbon 6K. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/adidas-metalbone-carbon-3-4-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "head-extreme-pro-2025",
@@ -994,7 +1056,9 @@
     "sr": "Dijamant, visok balans, tvrdo jezgro (Power Foam), površina UD Carbon / medium rough surface. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/head-extreme-pro-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-xplo-cmf-2026",
@@ -1022,7 +1086,9 @@
     "sr": "Geometrijski oblik, visok balans, meko jezgro (MultiEVA), površina Fibrix. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-xplo-cmf-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-wonder-2026",
@@ -1050,7 +1116,9 @@
     "sr": "Hibridni oblik, srednji balans, meko jezgro (MultiEVA), površina Fibrix (glass + carbon mix). Balans snage i kontrole — odgovara većini stilova. Meko jezgro štedi ruku. Lakši — brz na mreži."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-wonder-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-vertex-05-2026",
@@ -1078,7 +1146,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina Xtend Carbon 12K. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-vertex-05-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-icon-2026",
@@ -1106,7 +1176,9 @@
     "sr": "Dijamant, srednji balans, meko jezgro (MultiEVA), površina Xtend Carbon 12K. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-icon-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-hack-04-2026",
@@ -1134,7 +1206,9 @@
     "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina TriCarbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-hack-04-2026.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "bullpadel-elite-w-2025",
@@ -1162,7 +1236,9 @@
     "sr": "Hibridni oblik, srednji balans, meko jezgro (MultiEVA), površina Fibrix. Balans snage i kontrole — odgovara većini stilova. Meko jezgro štedi ruku. Lakši — brz na mreži."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/bullpadel-elite-w-2025.webp",
+   "imageCredit": "PadelManija"
   },
   {
    "id": "adidas-adipower-10th-anniversary-2025",
@@ -1190,7 +1266,9 @@
     "sr": "Dijamant, visok balans, tvrdo jezgro (Eva High Memory), površina Carbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
    },
    "draft": true,
-   "source": "padelmanija"
+   "source": "padelmanija",
+   "image": "img/rackets/adidas-adipower-10th-anniversary-2025.webp",
+   "imageCredit": "PadelManija"
   }
  ]
 }
