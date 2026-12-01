@@ -5,28 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Padel Racket Finder — Groshkov Padel</title>
 <meta name="description" content="Izbor padel reketa za 1 minut: 7 pitanja, 3 reketa za tvoju igru i cene u prodavnicama u Srbiji. Подбор падел-ракетки за 1 минуту.">
-<meta name="theme-color" content="#0B1F33">
+<meta name="theme-color" content="#272757">
 <meta property="og:title" content="Padel Racket Finder — Groshkov Padel">
 <meta property="og:description" content="7 pitanja → 3 reketa za tvoju igru, sa cenama u Srbiji.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F33'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23DFFF4F'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23272757'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23E35336'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
 <style>
 :root{
-  --ink:#0B1F33;        /* night navy */
-  --ink-2:#163452;
-  --court:#1F6FB2;      /* court blue */
-  --ball:#DFFF4F;       /* ball lime */
-  --ball-ink:#1B2A00;
-  --paper:#F4F2EC;
-  --card:#FFFFFF;
-  --line:#E3DFD4;
-  --muted:#5D6B7A;
-  --text:#0B1F33;
-  --warn:#C2571A;
+  /* Desert mirage: navy #272757, terracotta #E35336, sage #98A869, sand #C2B280 */
+  --ink:#272757;        /* navy */
+  --ink-2:#3A3A70;
+  --terra:#D2462B;      /* terracotta, darkened for AA contrast with white text */
+  --terra-hi:#E35336;   /* original terracotta for large accents */
+  --terra-dk:#A8361F;
+  --sage:#98A869;
+  --sage-dk:#5E6B35;
+  --sand:#C2B280;
+  --paper:#F5F0E4;
+  --card:#FFFDF8;
+  --line:#E4DCC6;
+  --muted:#66657A;
+  --on-dark:#D9D3E6;
+  --text:#272757;
+  --warn:#A8361F;
   --radius:20px;
-  --shadow:0 1px 2px rgba(11,31,51,.06),0 8px 24px rgba(11,31,51,.08);
+  --shadow:0 1px 2px rgba(39,39,87,.06),0 8px 24px rgba(39,39,87,.08);
   --head:"Unbounded",system-ui,sans-serif;
   --body:"Manrope",system-ui,sans-serif;
 }
@@ -42,38 +47,38 @@ a{color:inherit}
 header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:10}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:.01em}
-.brand i{width:22px;height:22px;border-radius:50%;background:var(--ball);display:block;box-shadow:inset -4px -3px 0 rgba(0,0,0,.12)}
-.brand small{display:block;font:600 11px/1 var(--body);color:#9FB3C8;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.brand i{width:22px;height:22px;border-radius:50%;background:var(--terra-hi);display:block;box-shadow:inset -4px -3px 0 rgba(0,0,0,.12)}
+.brand small{display:block;font:600 11px/1 var(--body);color:var(--sand);letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
 .lang{display:flex;background:rgba(255,255,255,.08);border-radius:999px;padding:3px}
-.lang button{border:0;background:none;color:#C9D6E3;padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
-.lang button[aria-pressed="true"]{background:var(--ball);color:var(--ball-ink)}
+.lang button{border:0;background:none;color:var(--on-dark);padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
+.lang button[aria-pressed="true"]{background:var(--sand);color:var(--ink)}
 
 /* hero */
 .hero{background:var(--ink);color:#fff;overflow:hidden;position:relative}
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:rgba(255,255,255,.08)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding-top:56px;padding-bottom:72px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--ball);letter-spacing:.06em;text-transform:uppercase}
-.eyebrow::before{content:"";width:18px;height:2px;background:var(--ball)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--sand);letter-spacing:.06em;text-transform:uppercase}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--sand)}
 h1{font-family:var(--head);font-weight:800;font-size:clamp(32px,5.4vw,56px);line-height:1.05;margin:16px 0 18px;letter-spacing:-.01em}
-h1 em{font-style:normal;color:var(--ball)}
-.lead{font-size:18px;color:#C9D6E3;max-width:34em;margin:0 0 28px}
+h1 em{font-style:normal;color:var(--terra-hi)}
+.lead{font-size:18px;color:var(--on-dark);max-width:34em;margin:0 0 28px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:16px 26px;font-weight:800;font-size:16px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,background .15s}
-.btn-ball{background:var(--ball);color:var(--ball-ink);box-shadow:0 6px 0 #A9C531}
-.btn-ball:hover{transform:translateY(-1px)}
-.btn-ball:active{transform:translateY(4px);box-shadow:0 2px 0 #A9C531}
+.btn-primary{background:var(--terra);color:#fff;box-shadow:0 6px 0 var(--terra-dk)}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-primary:active{transform:translateY(4px);box-shadow:0 2px 0 var(--terra-dk)}
 .btn-ghost{background:transparent;border:1.5px solid var(--line);color:var(--text)}
 .btn-ghost:hover{border-color:var(--ink)}
 .btn-ink{background:var(--ink);color:#fff}
-.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:34px 0 0;padding:0;list-style:none;color:#C9D6E3;font-size:14px;font-weight:600}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:34px 0 0;padding:0;list-style:none;color:var(--on-dark);font-size:14px;font-weight:600}
 .trust li{display:flex;align-items:center;gap:8px}
-.trust li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ball)}
+.trust li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sage)}
 .hero-art{position:relative;display:flex;justify-content:center}
 .hero-art svg{width:100%;max-width:340px;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
 
 /* how it works */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:-36px auto 56px;position:relative;z-index:1}
 .step{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
-.step .n{font-family:var(--head);font-weight:800;font-size:13px;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--ball);display:grid;place-items:center;margin-bottom:12px}
+.step .n{font-family:var(--head);font-weight:800;font-size:13px;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--sand);display:grid;place-items:center;margin-bottom:12px}
 .step h3{margin:0 0 6px;font-size:17px}
 .step p{margin:0;color:var(--muted);font-size:15px}
 
@@ -83,16 +88,16 @@ h1 em{font-style:normal;color:var(--ball)}
 .q-top{display:flex;align-items:center;gap:14px;margin-bottom:28px}
 .back{border:0;background:var(--card);width:42px;height:42px;border-radius:50%;box-shadow:var(--shadow);display:grid;place-items:center;flex:none}
 .back:disabled{opacity:.35;cursor:default}
-.progress{flex:1;height:10px;background:#E3DFD4;border-radius:99px;overflow:hidden}
-.progress span{display:block;height:100%;background:var(--court);border-radius:99px;transition:width .3s ease}
+.progress{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.progress span{display:block;height:100%;background:var(--terra);border-radius:99px;transition:width .3s ease}
 .q-count{font-weight:800;font-size:14px;color:var(--muted);min-width:44px;text-align:right}
 .q-title{font-family:var(--head);font-weight:700;font-size:clamp(24px,4vw,34px);line-height:1.15;margin:0 0 8px}
 .q-hint{color:var(--muted);margin:0 0 24px}
 .options{display:grid;gap:12px}
 .opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:var(--card);border:2px solid transparent;border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);transition:border-color .12s,transform .12s}
-.opt:hover{border-color:#C9D6E3}
+.opt:hover{border-color:var(--sand)}
 .opt:active{transform:scale(.99)}
-.opt[aria-pressed="true"]{border-color:var(--court);background:#F3F8FD}
+.opt[aria-pressed="true"]{border-color:var(--terra);background:#FBEDE7}
 .opt .ico{flex:none;width:44px;height:44px;border-radius:14px;background:var(--paper);display:grid;place-items:center;font-size:22px}
 .opt b{display:block;font-size:17px}
 .opt small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
@@ -103,30 +108,30 @@ h1 em{font-style:normal;color:var(--ball)}
 .results{flex:1;padding:36px 0 64px}
 .res-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
 .res-head h2{font-family:var(--head);font-size:clamp(26px,4vw,38px);line-height:1.1;margin:8px 0 0}
-.res-head .eyebrow{color:var(--court)}
-.res-head .eyebrow::before{background:var(--court)}
+.res-head .eyebrow{color:var(--terra)}
+.res-head .eyebrow::before{background:var(--terra)}
 .profile{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
 .profile li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;color:var(--ink-2)}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
 .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
-.card.top{outline:3px solid var(--ball);outline-offset:-3px}
+.card.top{outline:3px solid var(--terra-hi);outline-offset:-3px}
 .card-head{background:var(--ink);color:#fff;padding:18px 20px;display:flex;justify-content:space-between;gap:12px;align-items:start}
-.rank{font:800 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ball)}
+.rank{font:800 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--sand)}
 .card-head h3{margin:8px 0 2px;font-family:var(--head);font-size:19px;line-height:1.2}
-.card-head .brand-name{color:#9FB3C8;font-weight:700;font-size:13px}
-.match{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;text-align:center;background:conic-gradient(var(--ball) calc(var(--p)*1%),rgba(255,255,255,.12) 0)}
+.card-head .brand-name{color:var(--on-dark);font-weight:700;font-size:13px}
+.match{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;text-align:center;background:conic-gradient(var(--terra-hi) calc(var(--p)*1%),rgba(255,255,255,.14) 0)}
 .match span{width:52px;height:52px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:800 16px/1 var(--head)}
-.match small{display:block;font:700 9px/1 var(--body);color:#9FB3C8;margin-top:2px;letter-spacing:.04em}
+.match small{display:block;font:700 9px/1 var(--body);color:var(--on-dark);margin-top:2px;letter-spacing:.04em}
 .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:16px;flex:1}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{background:var(--paper);border-radius:8px;padding:4px 9px;font-size:12.5px;font-weight:700;color:var(--ink-2)}
 .bars{display:grid;gap:7px}
 .bar{display:grid;grid-template-columns:104px 1fr 22px;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--muted)}
-.bar i{height:8px;background:#ECE9E0;border-radius:9px;overflow:hidden}
-.bar i::after{content:"";display:block;height:100%;width:calc(var(--v)*10%);background:var(--court);border-radius:9px}
+.bar i{height:8px;background:#EDE7D8;border-radius:9px;overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:calc(var(--v)*10%);background:var(--sage);border-radius:9px}
 .bar b{color:var(--text);text-align:right}
-.why{background:#F6FAE3;border-left:4px solid var(--ball);border-radius:0 12px 12px 0;padding:12px 14px;font-size:14.5px}
-.why b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#5B6B12;margin-bottom:4px}
+.why{background:#EFF2E4;border-left:4px solid var(--sage);border-radius:0 12px 12px 0;padding:12px 14px;font-size:14.5px}
+.why b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--sage-dk);margin-bottom:4px}
 .price{border-top:1px dashed var(--line);padding-top:14px;margin-top:auto}
 .price strong{font-family:var(--head);font-size:24px;white-space:nowrap}
 .price small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
@@ -175,7 +180,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <span class="eyebrow" data-t="eyebrow"></span>
         <h1 data-t="h1" data-html></h1>
         <p class="lead" data-t="lead"></p>
-        <button class="btn btn-ball btn-start" type="button" id="start"><span data-t="start"></span> →</button>
+        <button class="btn btn-primary btn-start" type="button" id="start"><span data-t="start"></span> →</button>
         <ul class="trust">
           <li data-t="trust1"></li><li data-t="trust2"></li><li data-t="trust3"></li>
         </ul>
@@ -184,18 +189,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
         <svg viewBox="0 0 300 380">
           <defs>
             <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#2A7FC6"/><stop offset="1" stop-color="#14508A"/>
+              <stop offset="0" stop-color="#E35336"/><stop offset="1" stop-color="#B53A22"/>
             </linearGradient>
             <pattern id="holes" width="22" height="22" patternUnits="userSpaceOnUse">
-              <circle cx="11" cy="11" r="3.4" fill="#0B1F33" opacity=".55"/>
+              <circle cx="11" cy="11" r="3.4" fill="#272757" opacity=".45"/>
             </pattern>
           </defs>
-          <rect x="133" y="250" width="34" height="118" rx="12" fill="#F4F2EC"/>
-          <rect x="133" y="300" width="34" height="68" rx="12" fill="#DFFF4F"/>
-          <path d="M150 12c70 0 118 52 118 124 0 66-44 118-96 128l-6 22h-32l-6-22C76 254 32 202 32 136 32 64 80 12 150 12z" fill="url(#face)" stroke="#F4F2EC" stroke-width="8"/>
+          <rect x="133" y="250" width="34" height="118" rx="12" fill="#F5F0E4"/>
+          <rect x="133" y="300" width="34" height="68" rx="12" fill="#98A869"/>
+          <path d="M150 12c70 0 118 52 118 124 0 66-44 118-96 128l-6 22h-32l-6-22C76 254 32 202 32 136 32 64 80 12 150 12z" fill="url(#face)" stroke="#F5F0E4" stroke-width="8"/>
           <path d="M150 34c56 0 96 44 96 102 0 56-40 98-96 98s-96-42-96-98c0-58 40-102 96-102z" fill="url(#holes)"/>
-          <path d="M70 92c18-30 46-48 80-50" stroke="#DFFF4F" stroke-width="6" fill="none" stroke-linecap="round"/>
-          <circle cx="246" cy="292" r="30" fill="#DFFF4F"/>
+          <path d="M70 92c18-30 46-48 80-50" stroke="#C2B280" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="246" cy="292" r="30" fill="#E8DC9A"/>
           <path d="M222 274c14 10 14 30 0 40M270 274c-14 10-14 30 0 40" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>
         </svg>
       </div>
@@ -242,7 +247,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 
 <script>
 /* ============================================================
-   DATA — demo. Specs, ratings and prices are APPROXIMATE.
+   DATA — demo. Prices: eponuda.com minimums; specs and ratings are APPROXIMATE.
    Replace with Vlad's ratings and real offers (parser).
    ============================================================ */
 const DATA = {
@@ -250,53 +255,53 @@ const DATA = {
     { id: "eponuda", name: "eponuda.com", city: "Srbija", url: "https://www.eponuda.com", hasTestRackets: false }
   ],
   rackets: [
-    { id: "adidas-metalbone-ctrl-3-4-2025", brand: "Adidas", model: "Metalbone CTRL 3.4", year: 2025,
-      shape: "round", balance: "low", weightG: [345, 360], core: "medium", surface: "Carbon 12K",
-      ratings: { power: 7, control: 9, maneuver: 8, comfort: 8, sweetSpot: 8 }, minLevel: 2,
-      why: { ru: "Контрольная «круглая» версия Metalbone: прощает ошибки, легко держать мяч в игре и строить розыгрыш от защиты.",
-             sr: "Kontrolna, okrugla verzija Metalbone-a: oprašta greške, lako držiš loptu u igri i gradiš poen iz odbrane." } },
+    { id: "adidas-metalbone-carbon-ctrl-3-4-2025", brand: "Adidas", model: "Metalbone Carbon CTRL 3.4", year: 2025,
+      shape: "round", balance: "low", weightG: [345, 360], core: "soft", surface: "",
+      ratings: { power: 6, control: 9, maneuver: 8, comfort: 8, sweetSpot: 8 }, minLevel: 2,
+      why: { ru: "Контрольная версия Metalbone: круглая, низкий баланс, мягкое ядро. Прощает ошибки и легко держит мяч в игре.",
+             sr: "Kontrolna verzija Metalbone-a: okrugli, nizak balans, meko jezgro. Oprašta greške i lako drži loptu u igri." } },
     { id: "bullpadel-icon-2026", brand: "Bullpadel", model: "Icon", year: 2026,
-      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "Carbon 18K",
-      ratings: { power: 9, control: 6, maneuver: 6, comfort: 5, sweetSpot: 5 }, minLevel: 3,
-      why: { ru: "Для тех, кто закрывает очки сверху: высокий баланс и жёсткое ядро дают максимум на смэше. Нужна хорошая техника.",
-             sr: "Za one koji poen završavaju odozgo: visok balans i tvrdo jezgro daju maksimum na smeču. Potrebna je dobra tehnika." } },
+      shape: "teardrop", balance: "medium", weightG: [355, 370], core: "medium", surface: "",
+      ratings: { power: 8, control: 7, maneuver: 7, comfort: 6, sweetSpot: 7 }, minLevel: 2,
+      why: { ru: "«Капля» со средним балансом: хватает мощи для атаки, но не теряется контроль. Хороший шаг вперёд после первой ракетки.",
+             sr: "„Kap“ sa srednjim balansom: dovoljno snage za napad, a kontrola ostaje. Dobar korak napred posle prvog reketa." } },
     { id: "siux-fenix-elite-5-2025", brand: "Siux", model: "Fenix Elite 5", year: 2025,
-      shape: "diamond", balance: "high", weightG: [360, 375], core: "medium", surface: "Carbon 24K",
-      ratings: { power: 9, control: 7, maneuver: 6, comfort: 6, sweetSpot: 6 }, minLevel: 3,
-      why: { ru: "Атакующий диамант, но мягче классики: мощно на виборе и бандехе, при этом рука устаёт меньше.",
-             sr: "Napadački dijamant, ali mekši od klasike: snažno na viboru i bandehi, a ruka se manje umara." } },
+      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "",
+      ratings: { power: 9, control: 6, maneuver: 6, comfort: 5, sweetSpot: 6 }, minLevel: 3,
+      why: { ru: "Атакующий диамант с высоким балансом и жёстким ядром: максимум мощи на смэше и виборе. Нужна уверенная техника.",
+             sr: "Napadački dijamant sa visokim balansom i tvrdim jezgrom: maksimum snage na smeču i viboru. Potrebna sigurna tehnika." } },
     { id: "head-speed-team-2025", brand: "Head", model: "Speed Team", year: 2025,
-      shape: "teardrop", balance: "medium", weightG: [345, 360], core: "medium", surface: "Fiberglass/Carbon",
-      ratings: { power: 7, control: 7, maneuver: 8, comfort: 7, sweetSpot: 7 }, minLevel: 2,
-      why: { ru: "Универсальная «капля» за разумные деньги: быстрая у сетки, хватает и мощи, и контроля для роста.",
-             sr: "Univerzalna „kap“ za razumnu cenu: brza na mreži, dovoljno i snage i kontrole za napredak." } },
+      shape: "teardrop", balance: "medium", weightG: [350, 365], core: "medium", surface: "",
+      ratings: { power: 7, control: 7, maneuver: 8, comfort: 7, sweetSpot: 7 }, minLevel: 1,
+      why: { ru: "Универсальная «капля»: быстрая у сетки, ровный баланс мощи и контроля. Подойдёт и для старта, и для роста.",
+             sr: "Univerzalna „kap“: brza na mreži, ujednačen odnos snage i kontrole. Dobra i za početak i za napredak." } },
     { id: "bullpadel-hack-05-2027", brand: "Bullpadel", model: "Hack 05", year: 2027,
-      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "Carbon 18K",
-      ratings: { power: 10, control: 6, maneuver: 6, comfort: 5, sweetSpot: 5 }, minLevel: 4,
-      why: { ru: "Турнирное оружие для левой стороны: взрывной смэш «пор трес», но требует скорости руки и точного удара в центр.",
-             sr: "Turnirsko oružje za levu stranu: eksplozivan smeč „por tres“, ali traži brzu ruku i precizan pogodak u centar." } },
-    { id: "ring-rx-pad-gamma", brand: "Ring", model: "RX Pad Gamma", year: 2025,
-      shape: "round", balance: "low", weightG: [340, 355], core: "soft", surface: "Fiberglass",
-      ratings: { power: 5, control: 8, maneuver: 8, comfort: 9, sweetSpot: 9 }, minLevel: 1,
-      why: { ru: "Лучший старт: лёгкая, мягкая, большое пятно. Мяч летит сам, рука не болит — фокус на технике.",
-             sr: "Najbolji početak: lagan, mek, velika slatka tačka. Lopta sama leti, ruka ne boli — fokus na tehnici." } },
-    { id: "ring-rx-pad-uran", brand: "Ring", model: "RX Pad Uran", year: 2025,
-      shape: "teardrop", balance: "medium", weightG: [350, 365], core: "medium", surface: "Fiberglass/Carbon",
-      ratings: { power: 7, control: 7, maneuver: 7, comfort: 7, sweetSpot: 7 }, minLevel: 2,
-      why: { ru: "Бюджетная универсалка для следующего шага после первой ракетки: больше мощи, но всё ещё прощает.",
-             sr: "Budžetski univerzalac za sledeći korak posle prvog reketa: više snage, a i dalje oprašta." } },
-    { id: "ring-rx-pad-omega", brand: "Ring", model: "RX Pad Omega", year: 2025,
-      shape: "diamond", balance: "high", weightG: [355, 370], core: "medium", surface: "Carbon 3K",
-      ratings: { power: 8, control: 6, maneuver: 6, comfort: 6, sweetSpot: 6 }, minLevel: 3,
-      why: { ru: "Недорогой способ попробовать атакующий диамант, прежде чем тратиться на топовые модели.",
-             sr: "Jeftin način da probaš napadački dijamant pre nego što potrošiš na top modele." } }
+      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "",
+      ratings: { power: 10, control: 6, maneuver: 6, comfort: 4, sweetSpot: 5 }, minLevel: 4,
+      why: { ru: "Турнирное оружие: взрывной смэш, но жёсткая и требует скорости руки и точного попадания в центр.",
+             sr: "Turnirsko oružje: eksplozivan smeč, ali je tvrd i traži brzu ruku i precizan pogodak u centar." } },
+    { id: "ring-rx-pad-gamma", brand: "Ring", model: "RX Pad Gamma",
+      shape: "teardrop", balance: "medium", weightG: [355, 370], core: "medium", surface: "",
+      ratings: { power: 6, control: 6, maneuver: 7, comfort: 7, sweetSpot: 7 }, minLevel: 1,
+      why: { ru: "Недорогая «капля» на каждый день: немного больше мощи, чем у круглых моделей, и всё ещё прощает ошибки.",
+             sr: "Povoljna „kap“ za svaki dan: malo više snage od okruglih modela, a i dalje oprašta greške." } },
+    { id: "ring-rx-pad-uran", brand: "Ring", model: "RX Pad Uran",
+      shape: "round", balance: "low", weightG: [350, 365], core: "soft", surface: "",
+      ratings: { power: 5, control: 7, maneuver: 7, comfort: 8, sweetSpot: 8 }, minLevel: 1,
+      why: { ru: "Круглая и мягкая: большое пятно, комфортно для руки. Хороший бюджетный старт.",
+             sr: "Okrugao i mek: velika slatka tačka, prijatno za ruku. Dobar budžetski početak." } },
+    { id: "ring-rx-pad-omega", brand: "Ring", model: "RX Pad Omega",
+      shape: "round", balance: "low", weightG: [345, 360], core: "soft", surface: "",
+      ratings: { power: 5, control: 6, maneuver: 7, comfort: 8, sweetSpot: 8 }, minLevel: 1,
+      why: { ru: "Самая доступная: лёгкая, мягкая и прощающая. Чтобы попробовать падел без больших трат.",
+             sr: "Najpovoljniji: lagan, mek i oprašta greške. Da probaš padel bez velikog troška." } }
   ],
-  // Demo offers: approximate prices, checked 2026-12-01.
+  // Demo offers: minimum prices on eponuda.com, 2026-12-01. shopsCount = number of shops listing it.
   offers: [
-    ["adidas-metalbone-ctrl-3-4-2025", 31990], ["bullpadel-icon-2026", 29990], ["siux-fenix-elite-5-2025", 33990],
-    ["head-speed-team-2025", 17990], ["bullpadel-hack-05-2027", 38990], ["ring-rx-pad-gamma", 11990],
-    ["ring-rx-pad-uran", 14490], ["ring-rx-pad-omega", 16990]
-  ].map(([racketId, priceRsd]) => ({ racketId, shopId: "eponuda", priceRsd, inStock: true, url: "", checkedAt: "2026-12-01" }))
+    ["adidas-metalbone-carbon-ctrl-3-4-2025", 21749, 4], ["bullpadel-icon-2026", 24649, 4], ["siux-fenix-elite-5-2025", 20299, 4],
+    ["head-speed-team-2025", 20299], ["bullpadel-hack-05-2027", 36100, undefined, true], ["ring-rx-pad-gamma", 8050, 6],
+    ["ring-rx-pad-uran", 7630, 6], ["ring-rx-pad-omega", 6650, 6]
+  ].map(([racketId, priceRsd, shopsCount, preorder]) => ({ racketId, shopId: "eponuda", priceRsd, shopsCount, preorder: !!preorder, inStock: true, url: "", checkedAt: "2026-12-01" }))
 };
 
 /* ============================================================
@@ -314,9 +319,9 @@ const T = {
     of: "из", resEyebrow: "Твой подбор", resTitle: "3 ракетки под твою игру", restart: "Пройти заново",
     rank: ["Лучший выбор", "Вариант №2", "Вариант №3"], match: "совпад.",
     why: "Почему подходит", from: "от", buy: "Где купить", overBudget: "выше бюджета",
-    priceNote: (d, s) => `мин. цена · ${s} · ${d}`,
+    priceNote: (d, s, n) => `мин. цена${n ? ` · в ${n} магазинах` : ""} · ${s} · ${d}`, preorder: "предзаказ",
     empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или изменить ответы.",
-    note: "Бета-версия: характеристики, оценки и цены пока примерные и будут уточнены.",
+    note: "Бета-версия: характеристики и оценки ракеток пока примерные. Цены — минимальные на eponuda.com на дату проверки.",
     rating: { power: "Мощь", control: "Контроль", maneuver: "Манёвр", comfort: "Комфорт", sweetSpot: "Свит-спот" },
     shape: { round: "Круглая", teardrop: "Капля", diamond: "Диамант" },
     balance: { low: "Низкий баланс", medium: "Средний баланс", high: "Высокий баланс" },
@@ -359,9 +364,9 @@ const T = {
     of: "od", resEyebrow: "Tvoj izbor", resTitle: "3 reketa za tvoju igru", restart: "Ponovi kviz",
     rank: ["Najbolji izbor", "Opcija br. 2", "Opcija br. 3"], match: "poklap.",
     why: "Zašto odgovara", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
-    priceNote: (d, s) => `najniža cena · ${s} · ${d}`,
+    priceNote: (d, s, n) => `najniža cena${n ? ` · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : ""} · ${s} · ${d}`, preorder: "prednarudžbina",
     empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili druge odgovore.",
-    note: "Beta verzija: karakteristike, ocene i cene su za sada okvirne i biće precizirane.",
+    note: "Beta verzija: karakteristike i ocene reketa su za sada okvirne. Cene su najniže na eponuda.com na dan provere.",
     rating: { power: "Snaga", control: "Kontrola", maneuver: "Manevar", comfort: "Udobnost", sweetSpot: "Sweet spot" },
     shape: { round: "Okrugli", teardrop: "Kap", diamond: "Dijamant" },
     balance: { low: "Nizak balans", medium: "Srednji balans", high: "Visok balans" },
@@ -519,13 +524,13 @@ function renderResults() {
   $("#cards").className = "cards";
   $("#cards").innerHTML = res.map((m, i) => {
     const r = m.racket, shop = DATA.shops.find(s => s.id === m.offer.shopId);
-    const q = encodeURIComponent(`${r.brand} ${r.model} ${r.year} cena Srbija`);
+    const q = encodeURIComponent(`${r.brand} ${r.model} ${r.year || ""} cena Srbija`);
     const href = m.offer.url || `https://www.google.com/search?q=${q}`;
     const date = new Date(m.offer.checkedAt).toLocaleDateString(lang === "ru" ? "ru-RU" : "sr-Latn-RS");
     return `
     <article class="card${i === 0 ? " top" : ""}">
       <div class="card-head">
-        <div><div class="rank">${esc(L.rank[i])}</div><h3>${esc(r.model)}</h3><div class="brand-name">${esc(r.brand)} · ${r.year}</div></div>
+        <div><div class="rank">${esc(L.rank[i])}</div><h3>${esc(r.model)}</h3><div class="brand-name">${esc(r.brand)}${r.year ? ` · ${r.year}` : ""}</div></div>
         <div class="match" style="--p:${m.score}"><span><div>${m.score}<small>${esc(L.match)}</small></div></span></div>
       </div>
       <div class="card-body">
@@ -538,10 +543,10 @@ function renderResults() {
         </div>
         <div class="why"><b>${esc(L.why)}</b>${esc(r.why[lang])}</div>
         <div class="price">
-          <div><span style="color:var(--muted);font-weight:700">${esc(L.from)}</span> <strong>${fmt(m.offer.priceRsd)} RSD</strong>${m.overBudget ? `<div class="over">${esc(L.overBudget)}</div>` : ""}</div>
-          <small>${esc(L.priceNote(date, shop ? shop.name : ""))}</small>
+          <div><span style="color:var(--muted);font-weight:700">${esc(L.from)}</span> <strong>${fmt(m.offer.priceRsd)} RSD</strong>${m.overBudget ? `<div class="over">${esc(L.overBudget)}</div>` : ""}${m.offer.preorder ? `<div class="over">${esc(L.preorder)}</div>` : ""}</div>
+          <small>${esc(L.priceNote(date, shop ? shop.name : "", m.offer.shopsCount))}</small>
         </div>
-        <a class="btn ${i === 0 ? "btn-ball" : "btn-ink"}" href="${esc(href)}" target="_blank" rel="noopener">${esc(L.buy)} →</a>
+        <a class="btn ${i === 0 ? "btn-primary" : "btn-ink"}" href="${esc(href)}" target="_blank" rel="noopener">${esc(L.buy)} →</a>
       </div>
     </article>`;
   }).join("");

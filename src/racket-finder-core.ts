@@ -12,7 +12,7 @@ export interface Racket {
   id: string; // also the slug
   brand: string;
   model: string;
-  year: number;
+  year?: number;
   shape: Shape;
   balance: Level3;
   weightG: [number, number];
@@ -38,6 +38,8 @@ export interface Offer {
   inStock: boolean;
   url: string;
   checkedAt: string; // ISO date
+  shopsCount?: number; // demo: aggregated offer from a price comparator
+  preorder?: boolean;
 }
 
 export interface Answers {
