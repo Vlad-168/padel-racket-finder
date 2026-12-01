@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Padel Racket Finder — Groshkov Padel</title>
+<meta name="description" content="Izbor padel reketa za 1 minut: 7 pitanja, 3 reketa od trenera Vlada Groškova i cene u prodavnicama u Srbiji. Подбор падел-ракетки за 1 минуту.">
+<meta name="theme-color" content="#0B1F33">
+<meta property="og:title" content="Padel Racket Finder — Groshkov Padel">
+<meta property="og:description" content="7 pitanja → 3 reketa za tvoju igru, sa cenama u Srbiji.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F33'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23DFFF4F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B1F33;        /* night navy */
+  --ink-2:#163452;
+  --court:#1F6FB2;      /* court blue */
+  --ball:#DFFF4F;       /* ball lime */
+  --ball-ink:#1B2A00;
+  --paper:#F4F2EC;
+  --card:#FFFFFF;
+  --line:#E3DFD4;
+  --muted:#5D6B7A;
+  --text:#0B1F33;
+  --warn:#C2571A;
+  --radius:20px;
+  --shadow:0 1px 2px rgba(11,31,51,.06),0 8px 24px rgba(11,31,51,.08);
+  --head:"Unbounded",system-ui,sans-serif;
+  --body:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.5 var(--body);min-height:100vh;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 16px}
+[hidden]{display:none!important}
+
+/* header */
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:.01em}
+.brand i{width:22px;height:22px;border-radius:50%;background:var(--ball);display:block;box-shadow:inset -4px -3px 0 rgba(0,0,0,.12)}
+.brand small{display:block;font:600 11px/1 var(--body);color:#9FB3C8;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.lang{display:flex;background:rgba(255,255,255,.08);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:#C9D6E3;padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
+.lang button[aria-pressed="true"]{background:var(--ball);color:var(--ball-ink)}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:rgba(255,255,255,.08)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding-top:56px;padding-bottom:72px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--ball);letter-spacing:.06em;text-transform:uppercase}
+.eyebrow::before{content:"";width:18px;height:2px;background:var(--ball)}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(32px,5.4vw,56px);line-height:1.05;margin:16px 0 18px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--ball)}
+.lead{font-size:18px;color:#C9D6E3;max-width:34em;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:16px 26px;font-weight:800;font-size:16px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,background .15s}
+.btn-ball{background:var(--ball);color:var(--ball-ink);box-shadow:0 6px 0 #A9C531}
+.btn-ball:hover{transform:translateY(-1px)}
+.btn-ball:active{transform:translateY(4px);box-shadow:0 2px 0 #A9C531}
+.btn-ghost{background:transparent;border:1.5px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--ink)}
+.btn-ink{background:var(--ink);color:#fff}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:34px 0 0;padding:0;list-style:none;color:#C9D6E3;font-size:14px;font-weight:600}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ball)}
+.hero-art{position:relative;display:flex;justify-content:center}
+.hero-art svg{width:100%;max-width:340px;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.coach-tag{position:absolute;left:0;bottom:8%;background:#fff;color:var(--ink);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow);font-size:13px;line-height:1.35;max-width:220px}
+.coach-tag b{display:block;font-family:var(--head);font-size:13px}
+
+/* how it works */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:-36px auto 56px;position:relative;z-index:1}
+.step{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.step .n{font-family:var(--head);font-weight:800;font-size:13px;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--ball);display:grid;place-items:center;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+
+/* quiz */
+.quiz{flex:1;padding:28px 0 64px}
+.quiz .wrap{max-width:720px}
+.q-top{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.back{border:0;background:var(--card);width:42px;height:42px;border-radius:50%;box-shadow:var(--shadow);display:grid;place-items:center;flex:none}
+.back:disabled{opacity:.35;cursor:default}
+.progress{flex:1;height:10px;background:#E3DFD4;border-radius:99px;overflow:hidden}
+.progress span{display:block;height:100%;background:var(--court);border-radius:99px;transition:width .3s ease}
+.q-count{font-weight:800;font-size:14px;color:var(--muted);min-width:44px;text-align:right}
+.q-title{font-family:var(--head);font-weight:700;font-size:clamp(24px,4vw,34px);line-height:1.15;margin:0 0 8px}
+.q-hint{color:var(--muted);margin:0 0 24px}
+.options{display:grid;gap:12px}
+.opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:var(--card);border:2px solid transparent;border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);transition:border-color .12s,transform .12s}
+.opt:hover{border-color:#C9D6E3}
+.opt:active{transform:scale(.99)}
+.opt[aria-pressed="true"]{border-color:var(--court);background:#F3F8FD}
+.opt .ico{flex:none;width:44px;height:44px;border-radius:14px;background:var(--paper);display:grid;place-items:center;font-size:22px}
+.opt b{display:block;font-size:17px}
+.opt small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+.fade{animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* results */
+.results{flex:1;padding:36px 0 64px}
+.res-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
+.res-head h2{font-family:var(--head);font-size:clamp(26px,4vw,38px);line-height:1.1;margin:8px 0 0}
+.res-head .eyebrow{color:var(--court)}
+.res-head .eyebrow::before{background:var(--court)}
+.profile{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.profile li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;color:var(--ink-2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.card.top{outline:3px solid var(--ball);outline-offset:-3px}
+.card-head{background:var(--ink);color:#fff;padding:18px 20px;display:flex;justify-content:space-between;gap:12px;align-items:start}
+.rank{font:800 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ball)}
+.card-head h3{margin:8px 0 2px;font-family:var(--head);font-size:19px;line-height:1.2}
+.card-head .brand-name{color:#9FB3C8;font-weight:700;font-size:13px}
+.match{flex:none;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;text-align:center;background:conic-gradient(var(--ball) calc(var(--p)*1%),rgba(255,255,255,.12) 0)}
+.match span{width:52px;height:52px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font:800 16px/1 var(--head)}
+.match small{display:block;font:700 9px/1 var(--body);color:#9FB3C8;margin-top:2px;letter-spacing:.04em}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:16px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--paper);border-radius:8px;padding:4px 9px;font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:104px 1fr 22px;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--muted)}
+.bar i{height:8px;background:#ECE9E0;border-radius:9px;overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:calc(var(--v)*10%);background:var(--court);border-radius:9px}
+.bar b{color:var(--text);text-align:right}
+.why{background:#F6FAE3;border-left:4px solid var(--ball);border-radius:0 12px 12px 0;padding:12px 14px;font-size:14.5px}
+.why b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#5B6B12;margin-bottom:4px}
+.price{border-top:1px dashed var(--line);padding-top:14px;margin-top:auto}
+.price strong{font-family:var(--head);font-size:24px;white-space:nowrap}
+.price small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.over{color:var(--warn);font-weight:800;font-size:12.5px}
+.card .btn{width:100%;padding:13px 18px;font-size:15px}
+.empty{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.cta{margin-top:28px;background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.cta h3{margin:0 0 4px;font-family:var(--head);font-size:20px}
+.cta p{margin:0;color:#C9D6E3}
+.res-actions{display:flex;flex-wrap:wrap;gap:10px}
+.res-actions .btn{padding:10px 18px;font-size:14px}
+.note{margin-top:18px;color:var(--muted);font-size:13px}
+
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:64px}
+  .hero-art{display:none}
+  .steps{grid-template-columns:1fr;gap:10px;margin-top:-32px}
+  .cards{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .lead{font-size:16px}
+  .btn-start{width:100%}
+  .bar{grid-template-columns:92px 1fr 22px}
+  .step{padding:16px 18px;display:grid;grid-template-columns:auto 1fr;column-gap:14px}
+  .step .n{grid-row:span 2;margin:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Groshkov Padel"><i></i><span>Racket Finder<small>Groshkov Padel</small></span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="sr">SR</button>
+      <button type="button" data-lang="ru">RU</button>
+    </div>
+  </div>
+</header>
+
+<main id="view-home">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" data-t="eyebrow"></span>
+        <h1 data-t="h1" data-html></h1>
+        <p class="lead" data-t="lead"></p>
+        <button class="btn btn-ball btn-start" type="button" id="start"><span data-t="start"></span> →</button>
+        <ul class="trust">
+          <li data-t="trust1"></li><li data-t="trust2"></li><li data-t="trust3"></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 300 380">
+          <defs>
+            <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2A7FC6"/><stop offset="1" stop-color="#14508A"/>
+            </linearGradient>
+            <pattern id="holes" width="22" height="22" patternUnits="userSpaceOnUse">
+              <circle cx="11" cy="11" r="3.4" fill="#0B1F33" opacity=".55"/>
+            </pattern>
+          </defs>
+          <rect x="133" y="250" width="34" height="118" rx="12" fill="#F4F2EC"/>
+          <rect x="133" y="300" width="34" height="68" rx="12" fill="#DFFF4F"/>
+          <path d="M150 12c70 0 118 52 118 124 0 66-44 118-96 128l-6 22h-32l-6-22C76 254 32 202 32 136 32 64 80 12 150 12z" fill="url(#face)" stroke="#F4F2EC" stroke-width="8"/>
+          <path d="M150 34c56 0 96 44 96 102 0 56-40 98-96 98s-96-42-96-98c0-58 40-102 96-102z" fill="url(#holes)"/>
+          <path d="M70 92c18-30 46-48 80-50" stroke="#DFFF4F" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="246" cy="292" r="30" fill="#DFFF4F"/>
+          <path d="M222 274c14 10 14 30 0 40M270 274c-14 10-14 30 0 40" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>
+        </svg>
+        <div class="coach-tag"><b data-t="coachName"></b><span data-t="coachRole"></span></div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3 data-t="s1t"></h3><p data-t="s1p"></p></div>
+      <div class="step"><div class="n">2</div><h3 data-t="s2t"></h3><p data-t="s2p"></p></div>
+      <div class="step"><div class="n">3</div><h3 data-t="s3t"></h3><p data-t="s3p"></p></div>
+    </div>
+  </div>
+</main>
+
+<main id="view-quiz" class="quiz" hidden>
+  <div class="wrap">
+    <div class="q-top">
+      <button class="back" type="button" id="back" aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <div class="progress"><span id="bar"></span></div>
+      <div class="q-count" id="count"></div>
+    </div>
+    <div id="question"></div>
+  </div>
+</main>
+
+<main id="view-results" class="results" hidden>
+  <div class="wrap">
+    <div class="res-head">
+      <div><span class="eyebrow" data-t="resEyebrow"></span><h2 data-t="resTitle"></h2></div>
+      <div class="res-actions"><button class="btn btn-ghost" type="button" id="restart" data-t="restart"></button></div>
+    </div>
+    <ul class="profile" id="profile"></ul>
+    <div id="cards"></div>
+    <div class="cta">
+      <div><h3 data-t="ctaTitle"></h3><p data-t="ctaText"></p></div>
+      <a class="btn btn-ball" href="https://instagram.com/groshkov.padel" target="_blank" rel="noopener" data-t="ctaBtn"></a>
+    </div>
+    <p class="note" data-t="note"></p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Groshkov Padel · Beograd</span>
+    <a href="https://instagram.com/groshkov.padel" target="_blank" rel="noopener">Instagram @groshkov.padel</a>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DATA — demo. Specs, ratings and prices are APPROXIMATE.
+   Replace with Vlad's ratings and real offers (parser).
+   ============================================================ */
+const DATA = {
+  shops: [
+    { id: "eponuda", name: "eponuda.com", city: "Srbija", url: "https://www.eponuda.com", hasTestRackets: false }
+  ],
+  rackets: [
+    { id: "adidas-metalbone-ctrl-3-4-2025", brand: "Adidas", model: "Metalbone CTRL 3.4", year: 2025,
+      shape: "round", balance: "low", weightG: [345, 360], core: "medium", surface: "Carbon 12K",
+      ratings: { power: 7, control: 9, maneuver: 8, comfort: 8, sweetSpot: 8 }, minLevel: 2,
+      why: { ru: "Контрольная «круглая» версия Metalbone: прощает ошибки, легко держать мяч в игре и строить розыгрыш от защиты.",
+             sr: "Kontrolna, okrugla verzija Metalbone-a: oprašta greške, lako držiš loptu u igri i gradiš poen iz odbrane." } },
+    { id: "bullpadel-icon-2026", brand: "Bullpadel", model: "Icon", year: 2026,
+      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "Carbon 18K",
+      ratings: { power: 9, control: 6, maneuver: 6, comfort: 5, sweetSpot: 5 }, minLevel: 3,
+      why: { ru: "Для тех, кто закрывает очки сверху: высокий баланс и жёсткое ядро дают максимум на смэше. Нужна хорошая техника.",
+             sr: "Za one koji poen završavaju odozgo: visok balans i tvrdo jezgro daju maksimum na smeču. Potrebna je dobra tehnika." } },
+    { id: "siux-fenix-elite-5-2025", brand: "Siux", model: "Fenix Elite 5", year: 2025,
+      shape: "diamond", balance: "high", weightG: [360, 375], core: "medium", surface: "Carbon 24K",
+      ratings: { power: 9, control: 7, maneuver: 6, comfort: 6, sweetSpot: 6 }, minLevel: 3,
+      why: { ru: "Атакующий диамант, но мягче классики: мощно на виборе и бандехе, при этом рука устаёт меньше.",
+             sr: "Napadački dijamant, ali mekši od klasike: snažno na viboru i bandehi, a ruka se manje umara." } },
+    { id: "head-speed-team-2025", brand: "Head", model: "Speed Team", year: 2025,
+      shape: "teardrop", balance: "medium", weightG: [345, 360], core: "medium", surface: "Fiberglass/Carbon",
+      ratings: { power: 7, control: 7, maneuver: 8, comfort: 7, sweetSpot: 7 }, minLevel: 2,
+      why: { ru: "Универсальная «капля» за разумные деньги: быстрая у сетки, хватает и мощи, и контроля для роста.",
+             sr: "Univerzalna „kap“ za razumnu cenu: brza na mreži, dovoljno i snage i kontrole za napredak." } },
+    { id: "bullpadel-hack-05-2027", brand: "Bullpadel", model: "Hack 05", year: 2027,
+      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "Carbon 18K",
+      ratings: { power: 10, control: 6, maneuver: 6, comfort: 5, sweetSpot: 5 }, minLevel: 4,
+      why: { ru: "Турнирное оружие для левой стороны: взрывной смэш «пор трес», но требует скорости руки и точного удара в центр.",
+             sr: "Turnirsko oružje za levu stranu: eksplozivan smeč „por tres“, ali traži brzu ruku i precizan pogodak u centar." } },
+    { id: "ring-rx-pad-gamma", brand: "Ring", model: "RX Pad Gamma", year: 2025,
+      shape: "round", balance: "low", weightG: [340, 355], core: "soft", surface: "Fiberglass",
+      ratings: { power: 5, control: 8, maneuver: 8, comfort: 9, sweetSpot: 9 }, minLevel: 1,
+      why: { ru: "Лучший старт: лёгкая, мягкая, большое пятно. Мяч летит сам, рука не болит — фокус на технике.",
+             sr: "Najbolji početak: lagan, mek, velika slatka tačka. Lopta sama leti, ruka ne boli — fokus na tehnici." } },
+    { id: "ring-rx-pad-uran", brand: "Ring", model: "RX Pad Uran", year: 2025,
+      shape: "teardrop", balance: "medium", weightG: [350, 365], core: "medium", surface: "Fiberglass/Carbon",
+      ratings: { power: 7, control: 7, maneuver: 7, comfort: 7, sweetSpot: 7 }, minLevel: 2,
+      why: { ru: "Бюджетная универсалка для следующего шага после первой ракетки: больше мощи, но всё ещё прощает.",
+             sr: "Budžetski univerzalac za sledeći korak posle prvog reketa: više snage, a i dalje oprašta." } },
+    { id: "ring-rx-pad-omega", brand: "Ring", model: "RX Pad Omega", year: 2025,
+      shape: "diamond", balance: "high", weightG: [355, 370], core: "medium", surface: "Carbon 3K",
+      ratings: { power: 8, control: 6, maneuver: 6, comfort: 6, sweetSpot: 6 }, minLevel: 3,
+      why: { ru: "Недорогой способ попробовать атакующий диамант, прежде чем тратиться на топовые модели.",
+             sr: "Jeftin način da probaš napadački dijamant pre nego što potrošiš na top modele." } }
+  ],
+  // Demo offers: approximate prices, checked 2026-12-01.
+  offers: [
+    ["adidas-metalbone-ctrl-3-4-2025", 31990], ["bullpadel-icon-2026", 29990], ["siux-fenix-elite-5-2025", 33990],
+    ["head-speed-team-2025", 17990], ["bullpadel-hack-05-2027", 38990], ["ring-rx-pad-gamma", 11990],
+    ["ring-rx-pad-uran", 14490], ["ring-rx-pad-omega", 16990]
+  ].map(([racketId, priceRsd]) => ({ racketId, shopId: "eponuda", priceRsd, inStock: true, url: "", checkedAt: "2026-12-01" }))
+};
+
+/* ============================================================
+   I18N
+   ============================================================ */
+const T = {
+  ru: {
+    eyebrow: "Подбор от тренера",
+    h1: "Найди свою <em>падел-ракетку</em> за 1 минуту",
+    lead: "7 вопросов о твоей игре — и 3 ракетки, которые подойдут именно тебе. С объяснением тренера и ценами в магазинах Сербии.",
+    start: "Подобрать ракетку", trust1: "Тренер, 1-я лига Сербии · FIP", trust2: "Цены в RSD", trust3: "Бесплатно, без регистрации",
+    coachName: "Влад Грошков", coachRole: "тренер Groshkov Padel, Белград",
+    s1t: "Ответь на 7 вопросов", s1p: "Уровень, стиль, сторона, рука, вес, жёсткость и бюджет.",
+    s2t: "Получи топ-3", s2p: "Скоринг по оценкам тренера: мощь, контроль, манёвренность, комфорт, свит-спот.",
+    s3t: "Купи в Сербии", s3p: "Минимальная цена и куда идти за ракеткой.",
+    of: "из", resEyebrow: "Твой подбор", resTitle: "3 ракетки под твою игру", restart: "Пройти заново",
+    rank: ["Лучший выбор", "Вариант №2", "Вариант №3"], match: "совпад.",
+    why: "Комментарий тренера", from: "от", buy: "Где купить", overBudget: "выше бюджета",
+    priceNote: (d, s) => `мин. цена · ${s} · ${d}`,
+    empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или напиши Владу — подберём лично.",
+    ctaTitle: "Сомневаешься между вариантами?", ctaText: "Напиши Владу в Instagram — разберём твою игру и дадим потестить ракетки на корте.", ctaBtn: "Написать в Instagram",
+    note: "Бета-версия: характеристики, оценки и цены пока примерные и будут уточнены.",
+    rating: { power: "Мощь", control: "Контроль", maneuver: "Манёвр", comfort: "Комфорт", sweetSpot: "Свит-спот" },
+    shape: { round: "Круглая", teardrop: "Капля", diamond: "Диамант" },
+    balance: { low: "Низкий баланс", medium: "Средний баланс", high: "Высокий баланс" },
+    core: { soft: "Мягкая EVA", medium: "Средняя EVA", hard: "Жёсткая EVA" },
+    q: {
+      level: { t: "Как давно ты играешь?", h: "Честно — от этого зависит, насколько ракетка должна прощать ошибки.", o: [
+        ["🌱", "Новичок", "До 6 месяцев"], ["🎾", "Любитель", "Играю регулярно, 6 мес. – 2 года"],
+        ["🔥", "Продвинутый", "Уверенно играю виборы, бандехи, читаю игру"], ["🏆", "Турнирный", "Лиги, турниры, рейтинг"]] },
+      style: { t: "Какой у тебя стиль?", h: "Как ты чаще выигрываешь очко.", o: [
+        ["💥", "Атака", "Люблю смэш, вибору, закрывать у сетки"], ["🧱", "Защита", "Терпение, свечи, контроль и ошибки соперника"], ["⚖️", "Универсал", "Всего понемногу"]] },
+      side: { t: "На какой стороне играешь?", h: "Слева обычно больше атакуют сверху, справа — строят розыгрыш.", o: [
+        ["⬅️", "Слева", "Реверс"], ["➡️", "Справа", "Драйв"], ["↔️", "По-разному", "Нет постоянной стороны"]] },
+      pain: { t: "Болит локоть или плечо?", h: "Самый важный вопрос: от неправильной ракетки бывает «теннисный локоть».", o: [
+        ["✅", "Нет", "Всё отлично"], ["⚠️", "Иногда", "После долгих игр"], ["🩹", "Да, регулярно", "Нужна максимально щадящая ракетка"]] },
+      weight: { t: "Какой вес тебе ближе?", h: "Лёгкая — быстрее у сетки, тяжёлая — больше мощи и стабильности.", o: [
+        ["🪶", "Лёгкая", "до ~355 г"], ["🎯", "Средняя", "355–365 г"], ["🏋️", "Тяжёлая", "365 г и больше"], ["🤷", "Не знаю", "Подбери сам"]] },
+      core: { t: "Какое ощущение от удара нравится?", h: "Жёсткость резины (EVA) внутри ракетки.", o: [
+        ["☁️", "Мягкое", "Мяч сам вылетает, комфортно руке"], ["🎯", "Среднее", "Баланс отдачи и контроля"], ["🧊", "Жёсткое", "Контроль и мощь на быстрых ударах"], ["🤷", "Не знаю", "Подбери сам"]] },
+      budget: { t: "Какой бюджет?", h: "Покажем ракетки в пределах суммы (+10%).", o: [
+        ["💶", "До 15 000 RSD", "≈ до €130"], ["💶", "До 25 000 RSD", "≈ до €215"], ["💶", "До 35 000 RSD", "≈ до €300"], ["💎", "Без ограничений", "Нужна лучшая"]] }
+    },
+    chip: {
+      level: ["Новичок", "Любитель", "Продвинутый", "Турнирный"],
+      style: { attack: "Атака", defense: "Защита", allround: "Универсал" },
+      side: { left: "Слева", right: "Справа", any: "Обе стороны" },
+      pain: { no: "Рука ок", sometimes: "Рука иногда болит", yes: "Рука болит" },
+      weight: { light: "Лёгкая", medium: "Средний вес", heavy: "Тяжёлая", any: "Вес любой" },
+      core: { soft: "Мягкая EVA", medium: "Средняя EVA", hard: "Жёсткая EVA", any: "Жёсткость любая" },
+      budget: b => b === Infinity ? "Без лимита" : `до ${fmt(b)} RSD`
+    }
+  },
+  sr: {
+    eyebrow: "Izbor od trenera",
+    h1: "Pronađi svoj <em>padel reket</em> za 1 minut",
+    lead: "7 pitanja o tvojoj igri — i 3 reketa koja odgovaraju baš tebi. Sa objašnjenjem trenera i cenama u prodavnicama u Srbiji.",
+    start: "Izaberi reket", trust1: "Trener, 1. liga Srbije · FIP", trust2: "Cene u RSD", trust3: "Besplatno, bez registracije",
+    coachName: "Vlad Groškov", coachRole: "trener Groshkov Padel, Beograd",
+    s1t: "Odgovori na 7 pitanja", s1p: "Nivo, stil, strana, ruka, težina, tvrdoća i budžet.",
+    s2t: "Dobij top 3", s2p: "Ocene trenera: snaga, kontrola, manevar, udobnost, sweet spot.",
+    s3t: "Kupi u Srbiji", s3p: "Najniža cena i gde da kupiš reket.",
+    of: "od", resEyebrow: "Tvoj izbor", resTitle: "3 reketa za tvoju igru", restart: "Ponovi kviz",
+    rank: ["Najbolji izbor", "Opcija br. 2", "Opcija br. 3"], match: "poklap.",
+    why: "Komentar trenera", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
+    priceNote: (d, s) => `najniža cena · ${s} · ${d}`,
+    empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili piši Vladu — izabraćemo lično.",
+    ctaTitle: "Dvoumiš se između opcija?", ctaText: "Piši Vladu na Instagramu — analiziraćemo tvoju igru i daćemo ti da testiraš rekete na terenu.", ctaBtn: "Piši na Instagramu",
+    note: "Beta verzija: karakteristike, ocene i cene su za sada okvirne i biće precizirane.",
+    rating: { power: "Snaga", control: "Kontrola", maneuver: "Manevar", comfort: "Udobnost", sweetSpot: "Sweet spot" },
+    shape: { round: "Okrugli", teardrop: "Kap", diamond: "Dijamant" },
+    balance: { low: "Nizak balans", medium: "Srednji balans", high: "Visok balans" },
+    core: { soft: "Meka EVA", medium: "Srednja EVA", hard: "Tvrda EVA" },
+    q: {
+      level: { t: "Koliko dugo igraš padel?", h: "Iskreno — od toga zavisi koliko reket treba da oprašta greške.", o: [
+        ["🌱", "Početnik", "Do 6 meseci"], ["🎾", "Rekreativac", "Igram redovno, 6 meseci – 2 godine"],
+        ["🔥", "Napredni", "Sigurno igram viboru, bandehu, čitam igru"], ["🏆", "Takmičar", "Lige, turniri, rang lista"]] },
+      style: { t: "Kakav je tvoj stil igre?", h: "Kako najčešće osvajaš poen.", o: [
+        ["💥", "Napad", "Volim smeč, viboru, završavam na mreži"], ["🧱", "Odbrana", "Strpljenje, lobovi, kontrola i greške protivnika"], ["⚖️", "Univerzalno", "Pomalo od svega"]] },
+      side: { t: "Na kojoj strani terena igraš?", h: "Levo se obično više napada odozgo, desno se gradi poen.", o: [
+        ["⬅️", "Levo", "Revés"], ["➡️", "Desno", "Drive"], ["↔️", "Različito", "Nemam stalnu stranu"]] },
+      pain: { t: "Da li te boli lakat ili rame?", h: "Najvažnije pitanje: pogrešan reket može izazvati „teniski lakat“.", o: [
+        ["✅", "Ne", "Sve je u redu"], ["⚠️", "Ponekad", "Posle dužih mečeva"], ["🩹", "Da, redovno", "Treba mi najnežniji reket"]] },
+      weight: { t: "Koja težina ti više odgovara?", h: "Lakši — brži na mreži, teži — više snage i stabilnosti.", o: [
+        ["🪶", "Lakši", "do ~355 g"], ["🎯", "Srednji", "355–365 g"], ["🏋️", "Teži", "365 g i više"], ["🤷", "Ne znam", "Izaberi ti"]] },
+      core: { t: "Kakav osećaj pri udarcu voliš?", h: "Tvrdoća gume (EVA) unutar reketa.", o: [
+        ["☁️", "Mek", "Lopta sama izlazi, prijatno za ruku"], ["🎯", "Srednji", "Balans izlaza i kontrole"], ["🧊", "Tvrd", "Kontrola i snaga kod brzih udaraca"], ["🤷", "Ne znam", "Izaberi ti"]] },
+      budget: { t: "Koliki je budžet?", h: "Prikazaćemo rekete do tog iznosa (+10%).", o: [
+        ["💶", "Do 15.000 RSD", "≈ do €130"], ["💶", "Do 25.000 RSD", "≈ do €215"], ["💶", "Do 35.000 RSD", "≈ do €300"], ["💎", "Bez ograničenja", "Hoću najbolji"]] }
+    },
+    chip: {
+      level: ["Početnik", "Rekreativac", "Napredni", "Takmičar"],
+      style: { attack: "Napad", defense: "Odbrana", allround: "Univerzalno" },
+      side: { left: "Levo", right: "Desno", any: "Obe strane" },
+      pain: { no: "Ruka ok", sometimes: "Ruka ponekad boli", yes: "Ruka boli" },
+      weight: { light: "Lakši", medium: "Srednja težina", heavy: "Teži", any: "Težina bilo koja" },
+      core: { soft: "Meka EVA", medium: "Srednja EVA", hard: "Tvrda EVA", any: "Tvrdoća bilo koja" },
+      budget: b => b === Infinity ? "Bez limita" : `do ${fmt(b)} RSD`
+    }
+  }
+};
+
+/* ============================================================
+   SCORING — keep in sync with src/racket-finder-core.ts
+   ============================================================ */
+const QUESTIONS = [
+  { id: "level",  values: [1, 2, 3, 4] },
+  { id: "style",  values: ["attack", "defense", "allround"] },
+  { id: "side",   values: ["left", "right", "any"] },
+  { id: "pain",   values: ["no", "sometimes", "yes"] },
+  { id: "weight", values: ["light", "medium", "heavy", "any"] },
+  { id: "core",   values: ["soft", "medium", "hard", "any"] },
+  { id: "budget", values: [15000, 25000, 35000, Infinity] }
+];
+const avgW = r => (r.weightG[0] + r.weightG[1]) / 2;
+
+function weightsFor(a) {
+  const w = { power: 1, control: 1, maneuver: 1, comfort: .5, sweetSpot: .5 };
+  if (a.style === "attack") { w.power += 1.5; w.control -= .3; }
+  if (a.style === "defense") { w.control += 1.5; w.power -= .5; }
+  if (a.side === "left") w.power += .5;
+  if (a.side === "right") w.control += .5;
+  if (a.level <= 2) { w.sweetSpot += 1.5; w.comfort += .5; w.maneuver += .5; }
+  if (a.pain === "sometimes") w.comfort += 1;
+  if (a.pain === "yes") w.comfort += 2.5;
+  if (a.weight === "light") w.maneuver += 1;
+  return w;
+}
+function passes(r, a, offer, checkBudget) {
+  if (!offer || !offer.inStock) return false;
+  if (checkBudget && offer.priceRsd > a.budget * 1.1) return false;
+  if (r.minLevel > a.level + 1) return false;
+  if (a.pain === "yes" && (r.core === "hard" || (r.balance === "high" && avgW(r) > 370))) return false;
+  return true;
+}
+function scoreRacket(r, a) {
+  const w = weightsFor(a), keys = Object.keys(w);
+  const sumW = keys.reduce((s, k) => s + w[k], 0);
+  let s = keys.reduce((acc, k) => acc + w[k] * r.ratings[k], 0) / sumW * 10;
+  if (r.minLevel === a.level + 1) s -= 8;
+  if (r.shape === "diamond" && a.level <= 2) s -= 10;
+  if (r.shape === "round" && a.style === "attack" && a.level >= 3) s -= 5;
+  if (a.core !== "any" && r.core !== a.core) s -= 6;
+  if (a.weight === "light" && avgW(r) > 365) s -= 8;
+  if (a.weight === "heavy" && avgW(r) < 360) s -= 5;
+  if (a.pain === "sometimes" && r.core === "hard") s -= 8;
+  return Math.max(0, Math.min(100, Math.round(s)));
+}
+function findRackets(a, n = 3) {
+  const best = new Map();
+  for (const o of DATA.offers) if (o.inStock && (!best.has(o.racketId) || o.priceRsd < best.get(o.racketId).priceRsd)) best.set(o.racketId, o);
+  const scored = checkBudget => DATA.rackets
+    .filter(r => passes(r, a, best.get(r.id), checkBudget))
+    .map(r => { const offer = best.get(r.id); return { racket: r, offer, score: scoreRacket(r, a), overBudget: offer.priceRsd > a.budget * 1.1 }; })
+    .sort((x, y) => y.score - x.score);
+  const inBudget = scored(true);
+  if (inBudget.length >= n) return inBudget.slice(0, n);
+  const extra = scored(false).filter(m => m.overBudget).sort((x, y) => x.offer.priceRsd - y.offer.priceRsd).slice(0, n - inBudget.length);
+  return [...inBudget, ...extra];
+}
+
+/* ============================================================
+   UI
+   ============================================================ */
+const $ = s => document.querySelector(s);
+const fmt = n => n.toLocaleString("sr-RS").replace(/,/g, ".");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} } };
+
+let lang = new URLSearchParams(location.search).get("lang") || store.get("lang") || ((navigator.language || "").toLowerCase().startsWith("ru") ? "ru" : "sr");
+if (!T[lang]) lang = "sr";
+let step = 0, answers = {}, view = "home";
+
+function show(v) {
+  view = v;
+  for (const id of ["home", "quiz", "results"]) $("#view-" + id).hidden = id !== v;
+  window.scrollTo({ top: 0 });
+}
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  document.querySelectorAll("[data-t]").forEach(el => {
+    const v = T[lang][el.dataset.t];
+    if (el.hasAttribute("data-html")) el.innerHTML = v; else el.textContent = v;
+  });
+  if (view === "quiz") renderQuestion(false);
+  if (view === "results") renderResults();
+}
+
+function renderQuestion(animate = true) {
+  const q = QUESTIONS[step], L = T[lang].q[q.id];
+  $("#bar").style.width = ((step) / QUESTIONS.length * 100) + "%";
+  $("#count").textContent = `${step + 1}/${QUESTIONS.length}`;
+  $("#back").disabled = false;
+  $("#question").className = animate ? "fade" : "";
+  $("#question").innerHTML = `
+    <h2 class="q-title">${esc(L.t)}</h2>
+    <p class="q-hint">${esc(L.h)}</p>
+    <div class="options">${q.values.map((v, i) => `
+      <button type="button" class="opt" data-i="${i}" aria-pressed="${answers[q.id] === v}">
+        <span class="ico" aria-hidden="true">${L.o[i][0]}</span>
+        <span><b>${esc(L.o[i][1])}</b><small>${esc(L.o[i][2])}</small></span>
+      </button>`).join("")}
+    </div>`;
+  $("#question").querySelectorAll(".opt").forEach(btn => btn.addEventListener("click", () => {
+    answers[q.id] = q.values[+btn.dataset.i];
+    btn.setAttribute("aria-pressed", "true");
+    $("#bar").style.width = ((step + 1) / QUESTIONS.length * 100) + "%";
+    setTimeout(() => {
+      if (step < QUESTIONS.length - 1) { step++; renderQuestion(); }
+      else { show("results"); renderResults(); }
+    }, 180);
+  }));
+}
+
+function renderResults() {
+  const L = T[lang], a = answers;
+  const c = L.chip;
+  $("#profile").innerHTML = [c.level[a.level - 1], c.style[a.style], c.side[a.side], c.pain[a.pain], c.weight[a.weight], c.core[a.core], c.budget(a.budget)]
+    .map(x => `<li>${esc(x)}</li>`).join("");
+  const res = findRackets(a);
+  if (!res.length) { $("#cards").innerHTML = `<div class="empty">${esc(L.empty)}</div>`; return; }
+  $("#cards").className = "cards";
+  $("#cards").innerHTML = res.map((m, i) => {
+    const r = m.racket, shop = DATA.shops.find(s => s.id === m.offer.shopId);
+    const q = encodeURIComponent(`${r.brand} ${r.model} ${r.year} cena Srbija`);
+    const href = m.offer.url || `https://www.google.com/search?q=${q}`;
+    const date = new Date(m.offer.checkedAt).toLocaleDateString(lang === "ru" ? "ru-RU" : "sr-Latn-RS");
+    return `
+    <article class="card${i === 0 ? " top" : ""}">
+      <div class="card-head">
+        <div><div class="rank">${esc(L.rank[i])}</div><h3>${esc(r.model)}</h3><div class="brand-name">${esc(r.brand)} · ${r.year}</div></div>
+        <div class="match" style="--p:${m.score}"><span><div>${m.score}<small>${esc(L.match)}</small></div></span></div>
+      </div>
+      <div class="card-body">
+        <div class="chips">
+          <span class="chip">${esc(L.shape[r.shape])}</span><span class="chip">${esc(L.balance[r.balance])}</span>
+          <span class="chip">${r.weightG[0]}–${r.weightG[1]} g</span><span class="chip">${esc(L.core[r.core])}</span>
+        </div>
+        <div class="bars">${Object.keys(L.rating).map(k => `
+          <div class="bar"><span>${esc(L.rating[k])}</span><i style="--v:${r.ratings[k]}"></i><b>${r.ratings[k]}</b></div>`).join("")}
+        </div>
+        <div class="why"><b>${esc(L.why)}</b>${esc(r.why[lang])}</div>
+        <div class="price">
+          <div><span style="color:var(--muted);font-weight:700">${esc(L.from)}</span> <strong>${fmt(m.offer.priceRsd)} RSD</strong>${m.overBudget ? `<div class="over">${esc(L.overBudget)}</div>` : ""}</div>
+          <small>${esc(L.priceNote(date, shop ? shop.name : ""))}</small>
+        </div>
+        <a class="btn ${i === 0 ? "btn-ball" : "btn-ink"}" href="${esc(href)}" target="_blank" rel="noopener">${esc(L.buy)} →</a>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { lang = b.dataset.lang; store.set("lang", lang); applyLang(); }));
+$("#start").addEventListener("click", () => { step = 0; answers = {}; show("quiz"); renderQuestion(); });
+$("#back").addEventListener("click", () => { if (step > 0) { step--; renderQuestion(); } else show("home"); });
+$("#restart").addEventListener("click", () => { step = 0; answers = {}; show("quiz"); renderQuestion(); });
+applyLang();
+</script>
+</body>
+</html>
