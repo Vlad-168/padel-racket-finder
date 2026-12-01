@@ -257,62 +257,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 </svg>
 <script>
 /* ============================================================
-   DATA — demo. Prices: eponuda.com minimums; specs and ratings are APPROXIMATE.
-   Replace with Vlad's ratings and real offers (parser).
+   DATA — loaded from data/catalog.json (rackets, shops) and data/offers.json (prices).
+   Rackets with "draft": true have specs from shops and DRAFT ratings — calibrate by hand.
    ============================================================ */
-const DATA = {
-  shops: [
-    { id: "eponuda", name: "eponuda.com", city: "Srbija", url: "https://www.eponuda.com", hasTestRackets: false }
-  ],
-  rackets: [
-    { id: "adidas-metalbone-carbon-ctrl-3-4-2025", brand: "Adidas", model: "Metalbone Carbon CTRL 3.4", year: 2025,
-      shape: "round", balance: "low", weightG: [345, 360], core: "soft", surface: "",
-      ratings: { power: 6, control: 9, maneuver: 8, comfort: 8, sweetSpot: 8 }, minLevel: 2,
-      why: { ru: "Контрольная версия Metalbone: круглая, низкий баланс, мягкое ядро. Прощает ошибки и легко держит мяч в игре.",
-             sr: "Kontrolna verzija Metalbone-a: okrugli, nizak balans, meko jezgro. Oprašta greške i lako drži loptu u igri." } },
-    { id: "bullpadel-icon-2026", brand: "Bullpadel", model: "Icon", year: 2026,
-      shape: "teardrop", balance: "medium", weightG: [355, 370], core: "medium", surface: "",
-      ratings: { power: 8, control: 7, maneuver: 7, comfort: 6, sweetSpot: 7 }, minLevel: 2,
-      why: { ru: "«Капля» со средним балансом: хватает мощи для атаки, но не теряется контроль. Хороший шаг вперёд после первой ракетки.",
-             sr: "„Kap“ sa srednjim balansom: dovoljno snage za napad, a kontrola ostaje. Dobar korak napred posle prvog reketa." } },
-    { id: "siux-fenix-elite-5-2025", brand: "Siux", model: "Fenix Elite 5", year: 2025,
-      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "",
-      ratings: { power: 9, control: 6, maneuver: 6, comfort: 5, sweetSpot: 6 }, minLevel: 3,
-      why: { ru: "Атакующий диамант с высоким балансом и жёстким ядром: максимум мощи на смэше и виборе. Нужна уверенная техника.",
-             sr: "Napadački dijamant sa visokim balansom i tvrdim jezgrom: maksimum snage na smeču i viboru. Potrebna sigurna tehnika." } },
-    { id: "head-speed-team-2025", brand: "Head", model: "Speed Team", year: 2025,
-      shape: "teardrop", balance: "medium", weightG: [350, 365], core: "medium", surface: "",
-      ratings: { power: 7, control: 7, maneuver: 8, comfort: 7, sweetSpot: 7 }, minLevel: 1,
-      why: { ru: "Универсальная «капля»: быстрая у сетки, ровный баланс мощи и контроля. Подойдёт и для старта, и для роста.",
-             sr: "Univerzalna „kap“: brza na mreži, ujednačen odnos snage i kontrole. Dobra i za početak i za napredak." } },
-    { id: "bullpadel-hack-05-2027", brand: "Bullpadel", model: "Hack 05", year: 2027,
-      shape: "diamond", balance: "high", weightG: [360, 375], core: "hard", surface: "",
-      ratings: { power: 10, control: 6, maneuver: 6, comfort: 4, sweetSpot: 5 }, minLevel: 4,
-      why: { ru: "Турнирное оружие: взрывной смэш, но жёсткая и требует скорости руки и точного попадания в центр.",
-             sr: "Turnirsko oružje: eksplozivan smeč, ali je tvrd i traži brzu ruku i precizan pogodak u centar." } },
-    { id: "ring-rx-pad-gamma", brand: "Ring", model: "RX Pad Gamma",
-      shape: "teardrop", balance: "medium", weightG: [355, 370], core: "medium", surface: "",
-      ratings: { power: 6, control: 6, maneuver: 7, comfort: 7, sweetSpot: 7 }, minLevel: 1,
-      why: { ru: "Недорогая «капля» на каждый день: немного больше мощи, чем у круглых моделей, и всё ещё прощает ошибки.",
-             sr: "Povoljna „kap“ za svaki dan: malo više snage od okruglih modela, a i dalje oprašta greške." } },
-    { id: "ring-rx-pad-uran", brand: "Ring", model: "RX Pad Uran",
-      shape: "round", balance: "low", weightG: [350, 365], core: "soft", surface: "",
-      ratings: { power: 5, control: 7, maneuver: 7, comfort: 8, sweetSpot: 8 }, minLevel: 1,
-      why: { ru: "Круглая и мягкая: большое пятно, комфортно для руки. Хороший бюджетный старт.",
-             sr: "Okrugao i mek: velika slatka tačka, prijatno za ruku. Dobar budžetski početak." } },
-    { id: "ring-rx-pad-omega", brand: "Ring", model: "RX Pad Omega",
-      shape: "round", balance: "low", weightG: [345, 360], core: "soft", surface: "",
-      ratings: { power: 5, control: 6, maneuver: 7, comfort: 8, sweetSpot: 8 }, minLevel: 1,
-      why: { ru: "Самая доступная: лёгкая, мягкая и прощающая. Чтобы попробовать падел без больших трат.",
-             sr: "Najpovoljniji: lagan, mek i oprašta greške. Da probaš padel bez velikog troška." } }
-  ],
-  // Demo offers: minimum prices on eponuda.com, 2026-12-01. shopsCount = number of shops listing it.
-  offers: [
-    ["adidas-metalbone-carbon-ctrl-3-4-2025", 21749, 4], ["bullpadel-icon-2026", 24649, 4], ["siux-fenix-elite-5-2025", 20299, 4],
-    ["head-speed-team-2025", 20299], ["bullpadel-hack-05-2027", 36100, undefined, true], ["ring-rx-pad-gamma", 8050, 6],
-    ["ring-rx-pad-uran", 7630, 6], ["ring-rx-pad-omega", 6650, 6]
-  ].map(([racketId, priceRsd, shopsCount, preorder]) => ({ racketId, shopId: "eponuda", priceRsd, shopsCount, preorder: !!preorder, inStock: true, url: "", checkedAt: "2026-12-01" }))
-};
+let DATA = { shops: [], rackets: [], offers: [] };
+const dataReady = Promise.all(["data/catalog.json", "data/offers.json"].map(u => fetch(u).then(r => r.json())))
+  .then(([catalog, offers]) => { DATA = { shops: catalog.shops, rackets: catalog.rackets, offers: offers.offers }; })
+  .catch(err => console.error("Data load failed", err));
 
 /* ============================================================
    I18N
@@ -329,9 +280,9 @@ const T = {
     of: "из", resEyebrow: "Твой подбор", resTitle: "3 ракетки под твою игру", restart: "Пройти заново",
     rank: ["Лучший выбор", "Вариант №2", "Вариант №3"], match: "совпад.",
     why: "Почему подходит", from: "от", buy: "Где купить", overBudget: "выше бюджета",
-    priceNote: (d, s, n) => `мин. цена${n ? ` · в ${n} магазинах` : ""} · ${s} · ${d}`, preorder: "предзаказ", photoSoon: "фото скоро",
+    priceNote: (d, s, n) => `${n ? `мин. цена · в ${n} магазинах` : "цена"} · ${s} · ${d}`, preorder: "предзаказ", photoSoon: "фото скоро",
     empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или изменить ответы.",
-    note: "Бета-версия: характеристики и оценки ракеток пока примерные. Цены — минимальные на eponuda.com на дату проверки.",
+    note: "Бета-версия: характеристики и оценки ракеток пока примерные. Цены — из PadelManija и eponuda.com на дату проверки.",
     rating: { power: "Мощь", control: "Контроль", maneuver: "Манёвр", comfort: "Комфорт", sweetSpot: "Свит-спот" },
     shape: { round: "Круглая", teardrop: "Капля", diamond: "Диамант" },
     balance: { low: "Низкий баланс", medium: "Средний баланс", high: "Высокий баланс" },
@@ -374,9 +325,9 @@ const T = {
     of: "od", resEyebrow: "Tvoj izbor", resTitle: "3 reketa za tvoju igru", restart: "Ponovi kviz",
     rank: ["Najbolji izbor", "Opcija br. 2", "Opcija br. 3"], match: "poklap.",
     why: "Zašto odgovara", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
-    priceNote: (d, s, n) => `najniža cena${n ? ` · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : ""} · ${s} · ${d}`, preorder: "prednarudžbina", photoSoon: "fotografija uskoro",
+    priceNote: (d, s, n) => `${n ? `najniža cena · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : "cena"} · ${s} · ${d}`, preorder: "prednarudžbina", photoSoon: "fotografija uskoro",
     empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili druge odgovore.",
-    note: "Beta verzija: karakteristike i ocene reketa su za sada okvirne. Cene su najniže na eponuda.com na dan provere.",
+    note: "Beta verzija: karakteristike i ocene reketa su za sada okvirne. Cene su iz PadelManije i sa eponuda.com na dan provere.",
     rating: { power: "Snaga", control: "Kontrola", maneuver: "Manevar", comfort: "Udobnost", sweetSpot: "Sweet spot" },
     shape: { round: "Okrugli", teardrop: "Kap", diamond: "Dijamant" },
     balance: { low: "Nizak balans", medium: "Srednji balans", high: "Visok balans" },
@@ -553,7 +504,8 @@ document.addEventListener("error", e => {
     img.parentNode.innerHTML = `${silhouette(img.dataset.shape)}<span class="soon">${esc(T[lang].photoSoon)}</span>`;
 }, true);
 
-function renderResults() {
+async function renderResults() {
+  await dataReady;
   const L = T[lang], a = answers;
   const c = L.chip;
   $("#profile").innerHTML = [c.level[a.level - 1], c.style[a.style], c.side[a.side], c.pain[a.pain], c.weight[a.weight], c.core[a.core], c.budget(a.budget)]

@@ -1,0 +1,1196 @@
+{
+ "shops": [
+  {
+   "id": "padelmanija",
+   "name": "PadelManija",
+   "city": "Beograd",
+   "url": "https://padelmanija.rs",
+   "hasTestRackets": false
+  },
+  {
+   "id": "eponuda",
+   "name": "eponuda.com",
+   "city": "Srbija",
+   "url": "https://www.eponuda.com",
+   "hasTestRackets": false
+  }
+ ],
+ "rackets": [
+  {
+   "id": "ring-rx-pad-gamma",
+   "brand": "Ring",
+   "model": "RX Pad Gamma",
+   "year": null,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    355,
+    370
+   ],
+   "core": "medium",
+   "surface": "",
+   "ratings": {
+    "power": 6,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 6,
+    "sweetSpot": 7
+   },
+   "minLevel": 1,
+   "why": {
+    "ru": "Недорогая «капля» на каждый день: немного больше мощи, чем у круглых моделей, и всё ещё прощает ошибки.",
+    "sr": "Povoljna „kap“ za svaki dan: malo više snage od okruglih modela, a i dalje oprašta greške."
+   },
+   "draft": true,
+   "source": "manual"
+  },
+  {
+   "id": "ring-rx-pad-uran",
+   "brand": "Ring",
+   "model": "RX Pad Uran",
+   "year": null,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    350,
+    365
+   ],
+   "core": "soft",
+   "surface": "",
+   "ratings": {
+    "power": 4,
+    "control": 6,
+    "maneuver": 7,
+    "comfort": 7,
+    "sweetSpot": 7
+   },
+   "minLevel": 1,
+   "why": {
+    "ru": "Круглая и мягкая: большое пятно, комфортно для руки. Хороший бюджетный старт.",
+    "sr": "Okrugao i mek: velika slatka tačka, prijatno za ruku. Dobar budžetski početak."
+   },
+   "draft": true,
+   "source": "manual"
+  },
+  {
+   "id": "ring-rx-pad-omega",
+   "brand": "Ring",
+   "model": "RX Pad Omega",
+   "year": null,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    345,
+    360
+   ],
+   "core": "soft",
+   "surface": "",
+   "ratings": {
+    "power": 4,
+    "control": 5,
+    "maneuver": 8,
+    "comfort": 7,
+    "sweetSpot": 7
+   },
+   "minLevel": 1,
+   "why": {
+    "ru": "Самая доступная: лёгкая, мягкая и прощающая. Чтобы попробовать падел без больших трат.",
+    "sr": "Najpovoljniji: lagan, mek i oprašta greške. Da probaš padel bez velikog troška."
+   },
+   "draft": true,
+   "source": "manual"
+  },
+  {
+   "id": "bullpadel-nitro-control-2027",
+   "brand": "Bullpadel",
+   "model": "Nitro Control",
+   "year": 2027,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "soft",
+   "surface": "Polyglass",
+   "ratings": {
+    "power": 3,
+    "control": 7,
+    "maneuver": 6,
+    "comfort": 8,
+    "sweetSpot": 7
+   },
+   "minLevel": 1,
+   "why": {
+    "ru": "Круглая форма, низкий баланс, мягкое ядро (EVA Soft), покрытие Polyglass. Прощает ошибки и помогает держать мяч в игре. Мягкое ядро бережёт руку.",
+    "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft), površina Polyglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-nitro-woman-2027",
+   "brand": "Bullpadel",
+   "model": "Nitro Woman",
+   "year": 2027,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "soft",
+   "surface": "Polyglass",
+   "ratings": {
+    "power": 3,
+    "control": 7,
+    "maneuver": 6,
+    "comfort": 8,
+    "sweetSpot": 7
+   },
+   "minLevel": 1,
+   "why": {
+    "ru": "Круглая форма, низкий баланс, мягкое ядро (EVA Soft), покрытие Polyglass. Прощает ошибки и помогает держать мяч в игре. Мягкое ядро бережёт руку.",
+    "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft), površina Polyglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-ventus-hybrid-12k-lite-2027",
+   "brand": "Nox",
+   "model": "Ventus Hybrid 12K Lite",
+   "year": 2027,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    350,
+    360
+   ],
+   "core": "medium",
+   "surface": "12K Carbon",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 8,
+    "comfort": 5,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (MLD Black EVA), покрытие 12K Carbon. Баланс мощи и контроля — подходит большинству стилей. Лёгкая — быстрая у сетки.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Carbon. Balans snage i kontrole — odgovara većini stilova. Lakši — brz na mreži."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-genius-attack-12k-alum-xtrem-2027",
+   "brand": "Nox",
+   "model": "Genius Attack 12K Alum Xtrem",
+   "year": 2027,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "12K Alum Xtrem carbon",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (MLD Black EVA), покрытие 12K Alum Xtrem carbon. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Alum Xtrem carbon. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-ventus-control-3k-2027",
+   "brand": "Nox",
+   "model": "Ventus Control 3K",
+   "year": 2027,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "3K Carbon",
+   "ratings": {
+    "power": 4,
+    "control": 8,
+    "maneuver": 7,
+    "comfort": 6,
+    "sweetSpot": 8
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Круглая форма, низкий баланс, ядро средней жёсткости (HR3 Black EVA), покрытие 3K Carbon. Прощает ошибки и помогает держать мяч в игре.",
+    "sr": "Okrugli oblik, nizak balans, jezgro srednje tvrdoće (HR3 Black EVA), površina 3K Carbon. Oprašta greške i pomaže da lopta ostane u igri."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-ventus-control-12k-2027",
+   "brand": "Nox",
+   "model": "Ventus Control 12K",
+   "year": 2027,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "12K Carbon",
+   "ratings": {
+    "power": 5,
+    "control": 8,
+    "maneuver": 7,
+    "comfort": 5,
+    "sweetSpot": 8
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Круглая форма, низкий баланс, ядро средней жёсткости (MLD Black EVA), покрытие 12K Carbon. Прощает ошибки и помогает держать мяч в игре.",
+    "sr": "Okrugli oblik, nizak balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Carbon. Oprašta greške i pomaže da lopta ostane u igri."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-ml10-pro-cup-coorp-2027",
+   "brand": "Nox",
+   "model": "ML10 Pro Cup Coorp",
+   "year": 2027,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "soft",
+   "surface": "Silver Fiberglass",
+   "ratings": {
+    "power": 3,
+    "control": 7,
+    "maneuver": 6,
+    "comfort": 8,
+    "sweetSpot": 7
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Круглая форма, низкий баланс, мягкое ядро (HR3), покрытие Silver Fiberglass. Прощает ошибки и помогает держать мяч в игре. Мягкое ядро бережёт руку.",
+    "sr": "Okrugli oblik, nizak balans, meko jezgro (HR3), površina Silver Fiberglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "head-coello-pro-2026",
+   "brand": "Head",
+   "model": "Coello Pro",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "medium",
+   "surface": "Carbon Hybrid",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 5,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (Power Foam), покрытие Carbon Hybrid. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Power Foam), površina Carbon Hybrid. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "head-extreme-motion-2026",
+   "brand": "Head",
+   "model": "Extreme Motion",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    355,
+    365
+   ],
+   "core": "medium",
+   "surface": "UD Carbon / medium rough surface",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 5,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (Power Foam), покрытие UD Carbon / medium rough surface. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Power Foam), površina UD Carbon / medium rough surface. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-genius-12k-alum-xtrem-2027",
+   "brand": "Nox",
+   "model": "Genius 12K Alum Xtrem",
+   "year": 2027,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "12K Alum Xtrem carbon",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 5,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (MLD Black EVA), покрытие 12K Alum Xtrem carbon. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 12K Alum Xtrem carbon. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-genius-18k-alum-2027",
+   "brand": "Nox",
+   "model": "Genius 18K Alum",
+   "year": 2027,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "18K Alum Carbon",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 5,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (MLD Black EVA), покрытие 18K Alum Carbon. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 18K Alum Carbon. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-hack-05-2027",
+   "brand": "Bullpadel",
+   "model": "Hack 05",
+   "year": 2027,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "medium",
+   "surface": "TriCarbon 18K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (MultiEVA), покрытие TriCarbon 18K. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina TriCarbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-vertex-05-hybrid-2027",
+   "brand": "Bullpadel",
+   "model": "Vertex 05 Hybrid",
+   "year": 2027,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "medium",
+   "surface": "Xtend Carbon 12K, Top Spin rough",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 6,
+    "comfort": 6,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Гибридная форма, средний баланс, ядро средней жёсткости (MultiEVA), покрытие Xtend Carbon 12K, Top Spin rough. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Hibridni oblik, srednji balans, jezgro srednje tvrdoće (MultiEVA), površina Xtend Carbon 12K, Top Spin rough. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-vertex-05-2027",
+   "brand": "Bullpadel",
+   "model": "Vertex 05",
+   "year": 2027,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "medium",
+   "surface": "Xtend Carbon 12K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (MultiEVA), покрытие Xtend Carbon 12K. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina Xtend Carbon 12K. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-indiga-control-2025",
+   "brand": "Bullpadel",
+   "model": "Indiga Control",
+   "year": 2025,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "soft",
+   "surface": "Polyglass",
+   "ratings": {
+    "power": 3,
+    "control": 7,
+    "maneuver": 6,
+    "comfort": 8,
+    "sweetSpot": 7
+   },
+   "minLevel": 1,
+   "why": {
+    "ru": "Круглая форма, низкий баланс, мягкое ядро (EVA Soft), покрытие Polyglass. Прощает ошибки и помогает держать мяч в игре. Мягкое ядро бережёт руку.",
+    "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft), površina Polyglass. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "adidas-metalbone-reserve-edt-2026",
+   "brand": "Adidas",
+   "model": "Metalbone Reserve EDT",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "medium",
+   "surface": "Carbon Aluminized 16K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (EVA Soft Performance), покрытие Carbon Aluminized 16K. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (EVA Soft Performance), površina Carbon Aluminized 16K. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-at10-genius-18k-2024",
+   "brand": "Nox",
+   "model": "AT10 Genius 18K",
+   "year": 2024,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "Carbon 18K",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 5,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (MLD Black EVA), покрытие Carbon 18K. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina Carbon 18K. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-at10-genius-attack-12k-alum-xtrem-2026",
+   "brand": "Nox",
+   "model": "AT10 Genius Attack 12k Alum Xtrem",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "hard",
+   "surface": "12K Carbon",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 3,
+    "sweetSpot": 5
+   },
+   "minLevel": 4,
+   "why": {
+    "ru": "Диамант, высокий баланс, жёсткое ядро (Kern Black Eva), покрытие 12K Carbon. Для атаки и завершения сверху, требует уверенной техники. Жёсткое ядро — для быстрой руки.",
+    "sr": "Dijamant, visok balans, tvrdo jezgro (Kern Black Eva), površina 12K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "adidas-metalbone-carbon-3-5-2026",
+   "brand": "Adidas",
+   "model": "Metalbone Carbon 3.5",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "soft",
+   "surface": "Carbon 6K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 7,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, мягкое ядро (EVA Soft Performance), покрытие Carbon 6K. Для атаки и завершения сверху, требует уверенной техники. Мягкое ядро бережёт руку.",
+    "sr": "Dijamant, visok balans, meko jezgro (EVA Soft Performance), površina Carbon 6K. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "siux-electra-st5-pro-2026",
+   "brand": "Siux",
+   "model": "Electra ST5 Pro",
+   "year": 2026,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "medium",
+   "surface": "12K Carbon",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 5,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (EVA Medium Hard), покрытие 12K Carbon. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (EVA Medium Hard), površina 12K Carbon. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "siux-fenix-pro-5-2025",
+   "brand": "Siux",
+   "model": "Fenix Pro 5",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "medium",
+   "surface": "24K Carbon",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (Kern Black Eva), покрытие 24K Carbon. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Kern Black Eva), površina 24K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-at10-genius-18k-alum-2026",
+   "brand": "Nox",
+   "model": "AT10 Genius 18K Alum",
+   "year": 2026,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "18K Alum Carbon",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 5,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (MLD Black EVA), покрытие 18K Alum Carbon. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (MLD Black EVA), površina 18K Alum Carbon. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "nox-at10-genius-12k-alum-xtrem-2026",
+   "brand": "Nox",
+   "model": "AT10 Genius 12k Alum Xtrem",
+   "year": 2026,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "medium",
+   "surface": "12K Alum Xtrem carbon",
+   "ratings": {
+    "power": 8,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 5,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (HR3 Black EVA), покрытие 12K Alum Xtrem carbon. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (HR3 Black EVA), površina 12K Alum Xtrem carbon. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "head-speed-team-2025",
+   "brand": "Head",
+   "model": "Speed Team",
+   "year": 2025,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "medium",
+   "surface": "Fiberglass",
+   "ratings": {
+    "power": 6,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 6,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Форма «капля», средний баланс, ядро средней жёсткости (Power Foam), покрытие Fiberglass. Баланс мощи и контроля — подходит большинству стилей.",
+    "sr": "Oblik kapi, srednji balans, jezgro srednje tvrdoće (Power Foam), površina Fiberglass. Balans snage i kontrole — odgovara većini stilova."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "wilson-defy-v1-2025",
+   "brand": "Wilson",
+   "model": "Defy V1",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "medium",
+   "surface": "3K Carbon",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 5,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (Power Foam), покрытие 3K Carbon. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (Power Foam), površina 3K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "wilson-bela-pro-v3-2025",
+   "brand": "Wilson",
+   "model": "Bela Pro V3",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "hard",
+   "surface": "24K Carbon",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 3,
+    "sweetSpot": 5
+   },
+   "minLevel": 4,
+   "why": {
+    "ru": "Диамант, высокий баланс, жёсткое ядро (Firm EVA), покрытие 24K Carbon. Для атаки и завершения сверху, требует уверенной техники. Жёсткое ядро — для быстрой руки.",
+    "sr": "Dijamant, visok balans, tvrdo jezgro (Firm EVA), površina 24K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "siux-fenix-elite-5-2025",
+   "brand": "Siux",
+   "model": "Fenix Elite 5",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    355,
+    375
+   ],
+   "core": "hard",
+   "surface": "12K Carbon",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 3,
+    "sweetSpot": 5
+   },
+   "minLevel": 4,
+   "why": {
+    "ru": "Диамант, высокий баланс, жёсткое ядро (EVA Hard), покрытие 12K Carbon. Для атаки и завершения сверху, требует уверенной техники. Жёсткое ядро — для быстрой руки.",
+    "sr": "Dijamant, visok balans, tvrdo jezgro (EVA Hard), površina 12K Carbon. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-hack-04-hybrid-2025",
+   "brand": "Bullpadel",
+   "model": "Hack 04 Hybrid",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "medium",
+   "surface": "TriCarbon 18K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 5,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (MultiEVA), покрытие TriCarbon 18K. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina TriCarbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-pearl-2026",
+   "brand": "Bullpadel",
+   "model": "Pearl",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "medium",
+   "weightG": [
+    355,
+    365
+   ],
+   "core": "soft",
+   "surface": "Fibrix",
+   "ratings": {
+    "power": 8,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 8,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, средний баланс, мягкое ядро (MultiEVA), покрытие Fibrix. Для атаки и завершения сверху, требует уверенной техники. Мягкое ядро бережёт руку.",
+    "sr": "Dijamant, srednji balans, meko jezgro (MultiEVA), površina Fibrix. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "adidas-metalbone-carbon-ctrl-3-4-2025",
+   "brand": "Adidas",
+   "model": "Metalbone Carbon CTRL 3.4",
+   "year": 2025,
+   "shape": "round",
+   "balance": "low",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "soft",
+   "surface": "Carbon 6K",
+   "ratings": {
+    "power": 3,
+    "control": 7,
+    "maneuver": 7,
+    "comfort": 8,
+    "sweetSpot": 8
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Круглая форма, низкий баланс, мягкое ядро (EVA Soft Performance), покрытие Carbon 6K. Прощает ошибки и помогает держать мяч в игре. Мягкое ядро бережёт руку.",
+    "sr": "Okrugli oblik, nizak balans, meko jezgro (EVA Soft Performance), površina Carbon 6K. Oprašta greške i pomaže da lopta ostane u igri. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "adidas-metalbone-carbon-3-4-2025",
+   "brand": "Adidas",
+   "model": "Metalbone Carbon 3.4",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "soft",
+   "surface": "Carbon 6K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 7,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, мягкое ядро (EVA Soft Performance), покрытие Carbon 6K. Для атаки и завершения сверху, требует уверенной техники. Мягкое ядро бережёт руку.",
+    "sr": "Dijamant, visok balans, meko jezgro (EVA Soft Performance), površina Carbon 6K. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "head-extreme-pro-2025",
+   "brand": "Head",
+   "model": "Extreme Pro",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    375
+   ],
+   "core": "hard",
+   "surface": "UD Carbon / medium rough surface",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 4,
+   "why": {
+    "ru": "Диамант, высокий баланс, жёсткое ядро (Power Foam), покрытие UD Carbon / medium rough surface. Для атаки и завершения сверху, требует уверенной техники. Жёсткое ядро — для быстрой руки.",
+    "sr": "Dijamant, visok balans, tvrdo jezgro (Power Foam), površina UD Carbon / medium rough surface. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-xplo-cmf-2026",
+   "brand": "Bullpadel",
+   "model": "XPLO CMF",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    360,
+    370
+   ],
+   "core": "soft",
+   "surface": "Fibrix",
+   "ratings": {
+    "power": 9,
+    "control": 5,
+    "maneuver": 5,
+    "comfort": 7,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Геометрическая форма, высокий баланс, мягкое ядро (MultiEVA), покрытие Fibrix. Для атаки и завершения сверху, требует уверенной техники. Мягкое ядро бережёт руку.",
+    "sr": "Geometrijski oblik, visok balans, meko jezgro (MultiEVA), površina Fibrix. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-wonder-2026",
+   "brand": "Bullpadel",
+   "model": "Wonder",
+   "year": 2026,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    350,
+    360
+   ],
+   "core": "soft",
+   "surface": "Fibrix (glass + carbon mix)",
+   "ratings": {
+    "power": 5,
+    "control": 6,
+    "maneuver": 7,
+    "comfort": 8,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Гибридная форма, средний баланс, мягкое ядро (MultiEVA), покрытие Fibrix (glass + carbon mix). Баланс мощи и контроля — подходит большинству стилей. Мягкое ядро бережёт руку. Лёгкая — быстрая у сетки.",
+    "sr": "Hibridni oblik, srednji balans, meko jezgro (MultiEVA), površina Fibrix (glass + carbon mix). Balans snage i kontrole — odgovara većini stilova. Meko jezgro štedi ruku. Lakši — brz na mreži."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-vertex-05-2026",
+   "brand": "Bullpadel",
+   "model": "Vertex 05",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "medium",
+   "surface": "Xtend Carbon 12K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (MultiEVA), покрытие Xtend Carbon 12K. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina Xtend Carbon 12K. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-icon-2026",
+   "brand": "Bullpadel",
+   "model": "Icon",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "medium",
+   "weightG": [
+    370,
+    375
+   ],
+   "core": "soft",
+   "surface": "Xtend Carbon 12K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 7,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, средний баланс, мягкое ядро (MultiEVA), покрытие Xtend Carbon 12K. Для атаки и завершения сверху, требует уверенной техники. Мягкое ядро бережёт руку.",
+    "sr": "Dijamant, srednji balans, meko jezgro (MultiEVA), površina Xtend Carbon 12K. Za napad i završnicu odozgo, traži sigurnu tehniku. Meko jezgro štedi ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-hack-04-2026",
+   "brand": "Bullpadel",
+   "model": "Hack 04",
+   "year": 2026,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    365,
+    375
+   ],
+   "core": "medium",
+   "surface": "TriCarbon 18K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 5,
+    "comfort": 4,
+    "sweetSpot": 5
+   },
+   "minLevel": 3,
+   "why": {
+    "ru": "Диамант, высокий баланс, ядро средней жёсткости (MultiEVA), покрытие TriCarbon 18K. Для атаки и завершения сверху, требует уверенной техники.",
+    "sr": "Dijamant, visok balans, jezgro srednje tvrdoće (MultiEVA), površina TriCarbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "bullpadel-elite-w-2025",
+   "brand": "Bullpadel",
+   "model": "Elite W",
+   "year": 2025,
+   "shape": "teardrop",
+   "balance": "medium",
+   "weightG": [
+    345,
+    360
+   ],
+   "core": "soft",
+   "surface": "Fibrix",
+   "ratings": {
+    "power": 5,
+    "control": 6,
+    "maneuver": 7,
+    "comfort": 8,
+    "sweetSpot": 6
+   },
+   "minLevel": 2,
+   "why": {
+    "ru": "Гибридная форма, средний баланс, мягкое ядро (MultiEVA), покрытие Fibrix. Баланс мощи и контроля — подходит большинству стилей. Мягкое ядро бережёт руку. Лёгкая — быстрая у сетки.",
+    "sr": "Hibridni oblik, srednji balans, meko jezgro (MultiEVA), površina Fibrix. Balans snage i kontrole — odgovara većini stilova. Meko jezgro štedi ruku. Lakši — brz na mreži."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  },
+  {
+   "id": "adidas-adipower-10th-anniversary-2025",
+   "brand": "Adidas",
+   "model": "Adipower 10th Anniversary",
+   "year": 2025,
+   "shape": "diamond",
+   "balance": "high",
+   "weightG": [
+    355,
+    365
+   ],
+   "core": "hard",
+   "surface": "Carbon 18K",
+   "ratings": {
+    "power": 10,
+    "control": 6,
+    "maneuver": 6,
+    "comfort": 3,
+    "sweetSpot": 5
+   },
+   "minLevel": 4,
+   "why": {
+    "ru": "Диамант, высокий баланс, жёсткое ядро (Eva High Memory), покрытие Carbon 18K. Для атаки и завершения сверху, требует уверенной техники. Жёсткое ядро — для быстрой руки.",
+    "sr": "Dijamant, visok balans, tvrdo jezgro (Eva High Memory), površina Carbon 18K. Za napad i završnicu odozgo, traži sigurnu tehniku. Tvrdo jezgro — za brzu ruku."
+   },
+   "draft": true,
+   "source": "padelmanija"
+  }
+ ]
+}

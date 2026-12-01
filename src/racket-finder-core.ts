@@ -12,7 +12,7 @@ export interface Racket {
   id: string; // also the slug
   brand: string;
   model: string;
-  year?: number;
+  year?: number | null;
   shape: Shape;
   balance: Level3;
   weightG: [number, number];
@@ -22,6 +22,8 @@ export interface Racket {
   minLevel: 1 | 2 | 3 | 4;
   why: Record<Lang, string>;
   image?: string; // e.g. img/rackets/<id>.webp
+  draft?: boolean; // ratings/why not yet reviewed by Vlad
+  source?: string; // where specs came from: "padelmanija", "manual"
 }
 
 export interface Shop {

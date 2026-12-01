@@ -1,0 +1,396 @@
+{
+ "updatedAt": "2026-12-01",
+ "offers": [
+  {
+   "racketId": "adidas-metalbone-carbon-ctrl-3-4-2025",
+   "shopId": "eponuda",
+   "priceRsd": 21749,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01",
+   "shopsCount": 4
+  },
+  {
+   "racketId": "bullpadel-icon-2026",
+   "shopId": "eponuda",
+   "priceRsd": 24649,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01",
+   "shopsCount": 4
+  },
+  {
+   "racketId": "siux-fenix-elite-5-2025",
+   "shopId": "eponuda",
+   "priceRsd": 20299,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01",
+   "shopsCount": 4
+  },
+  {
+   "racketId": "head-speed-team-2025",
+   "shopId": "eponuda",
+   "priceRsd": 20299,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-hack-05-2027",
+   "shopId": "eponuda",
+   "priceRsd": 36100,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01",
+   "preorder": true
+  },
+  {
+   "racketId": "ring-rx-pad-gamma",
+   "shopId": "eponuda",
+   "priceRsd": 8050,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01",
+   "shopsCount": 6
+  },
+  {
+   "racketId": "ring-rx-pad-uran",
+   "shopId": "eponuda",
+   "priceRsd": 7630,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01",
+   "shopsCount": 6
+  },
+  {
+   "racketId": "ring-rx-pad-omega",
+   "shopId": "eponuda",
+   "priceRsd": 6650,
+   "inStock": true,
+   "url": "",
+   "checkedAt": "2026-12-01",
+   "shopsCount": 6
+  },
+  {
+   "racketId": "bullpadel-nitro-control-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 7900,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-nitro-control-2027/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-nitro-woman-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 7900,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-nitro-woman-2027/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-ventus-hybrid-12k-lite-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 32500,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-ventus-hybrid-12k-lite-2027/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-genius-attack-12k-alum-xtrem-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 41750,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-genius-attack-12k-alum-xtrem-2027-by-agustin-tapia/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-ventus-control-3k-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 38700,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-ventus-control-3k-2027-by-miguel-lamperti/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-ventus-control-12k-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 32700,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-ventus-control-12k-2027-by-aranzazu-osoro/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-ml10-pro-cup-coorp-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 17700,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-ml10-pro-cup-coorp-2027-by-miguel-lamperti/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "head-coello-pro-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 31800,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/head-coello-pro-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "head-extreme-motion-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 25970,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/head-extreme-motion-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-genius-12k-alum-xtrem-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 42750,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-genius-12k-alum-xtrem-2027-by-agustin-tapia/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-genius-18k-alum-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 42750,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-genius-18k-alum-2027-by-agustin-tapia/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-hack-05-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 36100,
+   "inStock": false,
+   "url": "https://padelmanija.rs/padel/bullpadel-hack-05-2027/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-vertex-05-hybrid-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 36100,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-vertex-05-hybrid-2027/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-vertex-05-2027",
+   "shopId": "padelmanija",
+   "priceRsd": 36100,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-vertex-05-2027/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-indiga-control-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 12499,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-indiga-control-2025-unisex/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "adidas-metalbone-reserve-edt-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 39999,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/adidas-metalbone-reserve-edt-2026-ale-galan/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-at10-genius-18k-2024",
+   "shopId": "padelmanija",
+   "priceRsd": 23999,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-at10-genius-18k-2024-by-agustin-tapia/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-at10-genius-attack-12k-alum-xtrem-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 31200,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-at10-genius-attack-12k-alum-xtrem-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "adidas-metalbone-carbon-3-5-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 34000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/adidas-metalbone-carbon-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "siux-electra-st5-pro-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 29750,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/siux-electra-st5-pro-2026-red-shadow-franco-stupaczuk/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "siux-fenix-pro-5-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 28000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/siux-fenix-pro-5-2025-alex-chozas/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-at10-genius-18k-alum-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 36550,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-at10-genius-18k-alum-2026-by-agustin-tapia/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "nox-at10-genius-12k-alum-xtrem-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 30600,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/nox-at10-luxury-genius-12k-alum-xtrem-2026-by-agustin-tapia/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "head-coello-pro-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 45000,
+   "inStock": false,
+   "url": "https://padelmanija.rs/padel/head-coello-pro-2026-special-pack/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "head-speed-team-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 18900,
+   "inStock": false,
+   "url": "https://padelmanija.rs/padel/head-speed-team-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "wilson-defy-v1-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 28499,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/wilson-defy-v1-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "wilson-bela-pro-v3-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 25999,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/wilson-bela-pro-v3-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "siux-fenix-elite-5-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 21000,
+   "inStock": false,
+   "url": "https://padelmanija.rs/padel/siux-fenix-elite-5-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-hack-04-hybrid-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 20800,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-hack-04-hybrid-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-pearl-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 27900,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-pearl-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "adidas-metalbone-carbon-ctrl-3-4-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 30000,
+   "inStock": false,
+   "url": "https://padelmanija.rs/padel/adidas-metalbone-carbon-ctrl-3-4-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "adidas-metalbone-carbon-3-4-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 30000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/adidas-metalbone-carbon-3-4-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "head-extreme-pro-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 23000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/head-extreme-pro-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-xplo-cmf-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 30000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-xplo-cmf-2026-martin-di-nenno/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-wonder-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 28000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-wonder-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-vertex-05-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 32100,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-vertex-05-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-icon-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 25500,
+   "inStock": false,
+   "url": "https://padelmanija.rs/padel/bullpadel-icon-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-hack-04-2026",
+   "shopId": "padelmanija",
+   "priceRsd": 36000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-hack-04-2026/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "bullpadel-elite-w-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 30000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/bullpadel-elite-w-2025/",
+   "checkedAt": "2026-12-01"
+  },
+  {
+   "racketId": "adidas-adipower-10th-anniversary-2025",
+   "shopId": "padelmanija",
+   "priceRsd": 41000,
+   "inStock": true,
+   "url": "https://padelmanija.rs/padel/adidas-adipower-10th-anniversary-2025/",
+   "checkedAt": "2026-12-01"
+  }
+ ]
+}
