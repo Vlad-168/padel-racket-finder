@@ -230,6 +230,7 @@ def main():
                 "ratings": draft_ratings(shape, balance, core, feel, surface, w, price),
                 "minLevel": min_level(levels, shape, feel),
                 "why": {l: why(l, raw_shape, shape, balance, core, core_name, surface, w) for l in ("ru", "sr")},
+                **({"forWomen": True} if re.search(r"\b(Woman|W|Girl)\b", model) else {}),
                 "draft": True, "source": SHOP_ID,
             })
             known.add(rid)

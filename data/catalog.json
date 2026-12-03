@@ -158,7 +158,8 @@
    "draft": true,
    "source": "padelmanija",
    "image": "img/rackets/bullpadel-nitro-woman-2027.webp",
-   "imageCredit": "PadelManija"
+   "imageCredit": "PadelManija",
+   "forWomen": true
   },
   {
    "id": "nox-ventus-hybrid-12k-lite-2027",
@@ -1238,7 +1239,8 @@
    "draft": true,
    "source": "padelmanija",
    "image": "img/rackets/bullpadel-elite-w-2025.webp",
-   "imageCredit": "PadelManija"
+   "imageCredit": "PadelManija",
+   "forWomen": true
   },
   {
    "id": "adidas-adipower-10th-anniversary-2025",

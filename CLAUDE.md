@@ -33,16 +33,19 @@
 - eponuda.com закрыта Cloudflare — не парсим; её 8 офферов (мин. цена, число магазинов) внесены вручную на 01.12.2026.
 - Если в бюджет проходит меньше 3 ракеток, выдача добирается ракетками чуть дороже с пометкой «выше бюджета».
 - Фото ракеток: `img/rackets/<id>.webp` + поля `image`, `imageCredit`. 39 фото взяты у PadelManija (`import_padelmanija.py --images`, белый фон обрезан, на сайте подпись «фото: PadelManija»). **Это фото магазина/брендов — получить разрешение PadelManija (B2B) или заменить своими.** У 3 Ring фото нет — показывается SVG-силуэт по форме.
-- Ссылка «Где купить» пока ведёт в поиск Google. Прямые ссылки появятся после парсера.
-- Если в бюджет проходит меньше 3 ракеток, выдача добирается ракетками чуть дороже с пометкой «выше бюджета».
+- «Где купить»: для PadelManija — прямая ссылка на товар, для eponuda-офферов — поиск Google.
+- Квиз: 8 вопросов (уровень, для кого, стиль, сторона, рука, вес, жёсткость, бюджет). Ракетки с `forWomen: true` не показываются при «для мужчины», при «для женщины» +4 к счёту и веса maneuver/comfort +.5.
+- В карточке «Почему подходит тебе» — до 3 пунктов, привязанных к ответам (`reasons()` в index.html), под ними общий текст `why`.
+- Ссылка на результат: `?r=<8 цифр — индексы ответов>&lang=ru|sr`, кнопка «Поделиться» (Web Share API или копирование).
 
 ## Модель данных
-- **Racket**: id/slug, brand, model, year, shape (round/teardrop/diamond), balance (low/medium/high), weightG [min,max], core (soft/medium/hard), surface, ratings {power, control, maneuver, comfort, sweetSpot} 1–10, minLevel 1–4, why {ru, sr}.
+- **Racket**: id/slug, brand, model, year, shape (round/teardrop/diamond), balance (low/medium/high), weightG [min,max], core (soft/medium/hard), surface, ratings {power, control, maneuver, comfort, sweetSpot} 1–10, minLevel 1–4, why {ru, sr}; опционально forWomen, image, imageCredit, draft, source.
+- **Offer** (доп.): shopsCount, preorder — для агрегированных офферов eponuda.
 - **Shop**: id, name, city, url, hasTestRackets.
 - **Offer**: racketId, shopId, priceRsd, inStock, url, checkedAt.
 
 ## Логика скоринга
-1. Жёсткие фильтры: нет в наличии; цена > бюджет × 1.1; minLevel > level + 1; при регулярной боли в руке — жёсткое ядро или высокий баланс при весе > 370 г.
+1. Жёсткие фильтры: нет в наличии; цена > бюджет × 1.1; minLevel > level + 1; женская модель при «для мужчины»; при регулярной боли в руке — жёсткое ядро или высокий баланс при весе > 370 г.
 2. Веса, база power 1, control 1, maneuver 1, comfort .5, sweetSpot .5:
    атака power +1.5, control −.3; защита control +1.5, power −.5; левая сторона power +.5, правая control +.5;
    уровень ≤ 2: sweetSpot +1.5, comfort +.5, maneuver +.5; боль: comfort +1 («иногда») / +2.5 («да»); лёгкий вес: maneuver +1.

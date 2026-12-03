@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Padel Racket Finder — Groshkov Padel</title>
-<meta name="description" content="Izbor padel reketa za 1 minut: 7 pitanja, 3 reketa za tvoju igru i cene u prodavnicama u Srbiji. Подбор падел-ракетки за 1 минуту.">
+<meta name="description" content="Izbor padel reketa za 1 minut: 8 pitanja, 3 reketa za tvoju igru i cene u prodavnicama u Srbiji. Подбор падел-ракетки за 1 минуту.">
 <meta name="theme-color" content="#272757">
 <meta property="og:title" content="Padel Racket Finder — Groshkov Padel">
-<meta property="og:description" content="7 pitanja → 3 reketa za tvoju igru, sa cenama u Srbiji.">
+<meta property="og:description" content="8 pitanja → 3 reketa za tvoju igru, sa cenama u Srbiji.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23272757'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23E35336'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -135,6 +135,11 @@ h1 em{font-style:normal;color:var(--terra-hi)}
 .bar i::after{content:"";display:block;height:100%;width:calc(var(--v)*10%);background:var(--sage);border-radius:9px}
 .bar b{color:var(--text);text-align:right}
 .why{background:#EFF2E4;border-left:4px solid var(--sage);border-radius:0 12px 12px 0;padding:12px 14px;font-size:14.5px}
+.why ul{margin:0 0 8px;padding:0;list-style:none;display:grid;gap:5px}
+.why li{position:relative;padding-left:22px;font-weight:600;color:var(--ink)}
+.why li::before{content:"✓";position:absolute;left:0;top:0;color:var(--sage-dk);font-weight:800}
+.why p{margin:0;color:var(--muted);font-size:13.5px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;box-shadow:var(--shadow);z-index:20}
 .why b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--sage-dk);margin-bottom:4px}
 .price{border-top:1px dashed var(--line);padding-top:14px;margin-top:auto}
 .price strong{font-family:var(--head);font-size:24px;white-space:nowrap}
@@ -234,13 +239,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
   <div class="wrap">
     <div class="res-head">
       <div><span class="eyebrow" data-t="resEyebrow"></span><h2 data-t="resTitle"></h2></div>
-      <div class="res-actions"><button class="btn btn-ghost" type="button" id="restart" data-t="restart"></button></div>
+      <div class="res-actions"><button class="btn btn-primary" type="button" id="share" data-t="share"></button><button class="btn btn-ghost" type="button" id="restart" data-t="restart"></button></div>
     </div>
     <ul class="profile" id="profile"></ul>
     <div id="cards"></div>
     <p class="note" data-t="note"></p>
   </div>
 </main>
+
+<div class="toast" id="toast" role="status" hidden></div>
 
 <footer>
   <div class="wrap">
@@ -272,17 +279,25 @@ const T = {
   ru: {
     eyebrow: "Падел · Сербия",
     h1: "Найди свою <em>падел-ракетку</em> за 1 минуту",
-    lead: "7 вопросов о твоей игре — и 3 ракетки, которые подойдут именно тебе. С ценами в магазинах Сербии.",
-    start: "Подобрать ракетку", trust1: "1 минута, 7 вопросов", trust2: "Цены в RSD", trust3: "Бесплатно, без регистрации",
-    s1t: "Ответь на 7 вопросов", s1p: "Уровень, стиль, сторона, рука, вес, жёсткость и бюджет.",
+    lead: "8 вопросов о твоей игре — и 3 ракетки, которые подойдут именно тебе. С ценами в магазинах Сербии.",
+    start: "Подобрать ракетку", trust1: "1 минута, 8 вопросов", trust2: "Цены в RSD", trust3: "Бесплатно, без регистрации",
+    s1t: "Ответь на 8 вопросов", s1p: "Уровень, стиль, сторона, рука, вес, жёсткость, бюджет.",
     s2t: "Получи топ-3", s2p: "Сравниваем ракетки по 5 параметрам: мощь, контроль, манёвренность, комфорт, свит-спот.",
     s3t: "Купи в Сербии", s3p: "Минимальная цена и куда идти за ракеткой.",
     of: "из", resEyebrow: "Твой подбор", resTitle: "3 ракетки под твою игру", restart: "Пройти заново",
     rank: ["Лучший выбор", "Вариант №2", "Вариант №3"], match: "совпад.",
-    why: "Почему подходит", from: "от", buy: "Где купить", overBudget: "выше бюджета",
+    why: "Почему подходит тебе", from: "от", share: "Поделиться", copied: "Ссылка скопирована", shareText: "Мой подбор падел-ракетки", buy: "Где купить", overBudget: "выше бюджета",
     priceNote: (d, s, n) => `${n ? `мин. цена · в ${n} магазинах` : "цена"} · ${s} · ${d}`, preorder: "предзаказ", photoSoon: "фото скоро", photoBy: "фото:",
     empty: "Под эти ответы в базе пока нет подходящих ракеток. Попробуй увеличить бюджет или изменить ответы.",
     note: "Бета-версия: характеристики и оценки ракеток пока примерные. Цены — из PadelManija и eponuda.com на дату проверки.",
+    rs: {
+      attack: p => `Мощь ${p}/10 — под атакующую игру`, left: p => `Хватает мощи для левой стороны (${p}/10)`,
+      defense: c => `Контроль ${c}/10 — для игры от защиты`, right: c => `Контроль ${c}/10 — для розыгрыша справа`,
+      allround: "Ровный баланс мощи и контроля", forgiving: s => `Большой свит-спот (${s}/10) прощает неточные удары`,
+      arm: "Мягкое ядро бережёт локоть и плечо", armMed: "Ядро без жёсткой отдачи в руку", light: w => `Лёгкая (${w} г) — быстрая у сетки`,
+      heavy: "Тяжёлая — стабильная на сильных ударах", core: "Жёсткость ядра — как ты любишь", cheap: "Заметно дешевле твоего бюджета",
+      women: "Модель сделана специально для женщин", agile: m => `Манёвренность ${m}/10 — быстрая у сетки`
+    },
     rating: { power: "Мощь", control: "Контроль", maneuver: "Манёвр", comfort: "Комфорт", sweetSpot: "Свит-спот" },
     shape: { round: "Круглая", teardrop: "Капля", diamond: "Диамант" },
     balance: { low: "Низкий баланс", medium: "Средний баланс", high: "Высокий баланс" },
@@ -291,6 +306,8 @@ const T = {
       level: { t: "Как давно ты играешь?", h: "Честно — от этого зависит, насколько ракетка должна прощать ошибки.", o: [
         ["🌱", "Новичок", "До 6 месяцев"], ["🎾", "Любитель", "Играю регулярно, 6 мес. – 2 года"],
         ["🔥", "Продвинутый", "Уверенно играю виборы, бандехи, читаю игру"], ["🏆", "Турнирный", "Лиги, турниры, рейтинг"]] },
+      gender: { t: "Для кого ракетка?", h: "Есть модели, сделанные специально для женщин: легче и мягче.", o: [
+        ["🙋‍♂️", "Для мужчины", ""], ["🙋‍♀️", "Для женщины", "Покажем и женские модели"], ["🤝", "Неважно", "Смотреть все модели"]] },
       style: { t: "Какой у тебя стиль?", h: "Как ты чаще выигрываешь очко.", o: [
         ["💥", "Атака", "Люблю смэш, вибору, закрывать у сетки"], ["🧱", "Защита", "Терпение, свечи, контроль и ошибки соперника"], ["⚖️", "Универсал", "Всего понемногу"]] },
       side: { t: "На какой стороне играешь?", h: "Слева обычно больше атакуют сверху, справа — строят розыгрыш.", o: [
@@ -306,6 +323,7 @@ const T = {
     },
     chip: {
       level: ["Новичок", "Любитель", "Продвинутый", "Турнирный"],
+      gender: { male: "Мужская", female: "Женская", any: "Любая модель" },
       style: { attack: "Атака", defense: "Защита", allround: "Универсал" },
       side: { left: "Слева", right: "Справа", any: "Обе стороны" },
       pain: { no: "Рука ок", sometimes: "Рука иногда болит", yes: "Рука болит" },
@@ -317,17 +335,25 @@ const T = {
   sr: {
     eyebrow: "Padel · Srbija",
     h1: "Pronađi svoj <em>padel reket</em> za 1 minut",
-    lead: "7 pitanja o tvojoj igri — i 3 reketa koja odgovaraju baš tebi. Sa cenama u prodavnicama u Srbiji.",
-    start: "Izaberi reket", trust1: "1 minut, 7 pitanja", trust2: "Cene u RSD", trust3: "Besplatno, bez registracije",
-    s1t: "Odgovori na 7 pitanja", s1p: "Nivo, stil, strana, ruka, težina, tvrdoća i budžet.",
+    lead: "8 pitanja o tvojoj igri — i 3 reketa koja odgovaraju baš tebi. Sa cenama u prodavnicama u Srbiji.",
+    start: "Izaberi reket", trust1: "1 minut, 8 pitanja", trust2: "Cene u RSD", trust3: "Besplatno, bez registracije",
+    s1t: "Odgovori na 8 pitanja", s1p: "Nivo, stil, strana, ruka, težina, tvrdoća, budžet.",
     s2t: "Dobij top 3", s2p: "Poredimo rekete po 5 parametara: snaga, kontrola, manevar, udobnost, sweet spot.",
     s3t: "Kupi u Srbiji", s3p: "Najniža cena i gde da kupiš reket.",
     of: "od", resEyebrow: "Tvoj izbor", resTitle: "3 reketa za tvoju igru", restart: "Ponovi kviz",
     rank: ["Najbolji izbor", "Opcija br. 2", "Opcija br. 3"], match: "poklap.",
-    why: "Zašto odgovara", from: "od", buy: "Gde kupiti", overBudget: "iznad budžeta",
+    why: "Zašto odgovara tebi", from: "od", share: "Podeli", copied: "Link je kopiran", shareText: "Moj izbor padel reketa", buy: "Gde kupiti", overBudget: "iznad budžeta",
     priceNote: (d, s, n) => `${n ? `najniža cena · u ${n} ${n >= 2 && n <= 4 ? "prodavnice" : "prodavnica"}` : "cena"} · ${s} · ${d}`, preorder: "prednarudžbina", photoSoon: "fotografija uskoro", photoBy: "foto:",
     empty: "Za ove odgovore u bazi još nema odgovarajućih reketa. Probaj veći budžet ili druge odgovore.",
     note: "Beta verzija: karakteristike i ocene reketa su za sada okvirne. Cene su iz PadelManije i sa eponuda.com na dan provere.",
+    rs: {
+      attack: p => `Snaga ${p}/10 — za napadačku igru`, left: p => `Dovoljno snage za levu stranu (${p}/10)`,
+      defense: c => `Kontrola ${c}/10 — za igru iz odbrane`, right: c => `Kontrola ${c}/10 — za gradnju poena sa desne strane`,
+      allround: "Ujednačen balans snage i kontrole", forgiving: s => `Velika slatka tačka (${s}/10) oprašta neprecizne udarce`,
+      arm: "Meko jezgro štedi lakat i rame", armMed: "Jezgro bez tvrdog udara u ruku", light: w => `Lakši (${w} g) — brz na mreži`,
+      heavy: "Teži — stabilan na jakim udarcima", core: "Tvrdoća jezgra — kako voliš", cheap: "Primetno jeftiniji od tvog budžeta",
+      women: "Model napravljen posebno za žene", agile: m => `Manevar ${m}/10 — brz na mreži`
+    },
     rating: { power: "Snaga", control: "Kontrola", maneuver: "Manevar", comfort: "Udobnost", sweetSpot: "Sweet spot" },
     shape: { round: "Okrugli", teardrop: "Kap", diamond: "Dijamant" },
     balance: { low: "Nizak balans", medium: "Srednji balans", high: "Visok balans" },
@@ -336,6 +362,8 @@ const T = {
       level: { t: "Koliko dugo igraš padel?", h: "Iskreno — od toga zavisi koliko reket treba da oprašta greške.", o: [
         ["🌱", "Početnik", "Do 6 meseci"], ["🎾", "Rekreativac", "Igram redovno, 6 meseci – 2 godine"],
         ["🔥", "Napredni", "Sigurno igram viboru, bandehu, čitam igru"], ["🏆", "Takmičar", "Lige, turniri, rang lista"]] },
+      gender: { t: "Za koga je reket?", h: "Postoje modeli napravljeni posebno za žene: lakši i mekši.", o: [
+        ["🙋‍♂️", "Za muškarca", ""], ["🙋‍♀️", "Za ženu", "Prikazaćemo i ženske modele"], ["🤝", "Svejedno", "Svi modeli"]] },
       style: { t: "Kakav je tvoj stil igre?", h: "Kako najčešće osvajaš poen.", o: [
         ["💥", "Napad", "Volim smeč, viboru, završavam na mreži"], ["🧱", "Odbrana", "Strpljenje, lobovi, kontrola i greške protivnika"], ["⚖️", "Univerzalno", "Pomalo od svega"]] },
       side: { t: "Na kojoj strani terena igraš?", h: "Levo se obično više napada odozgo, desno se gradi poen.", o: [
@@ -351,6 +379,7 @@ const T = {
     },
     chip: {
       level: ["Početnik", "Rekreativac", "Napredni", "Takmičar"],
+      gender: { male: "Muški", female: "Ženski", any: "Bilo koji model" },
       style: { attack: "Napad", defense: "Odbrana", allround: "Univerzalno" },
       side: { left: "Levo", right: "Desno", any: "Obe strane" },
       pain: { no: "Ruka ok", sometimes: "Ruka ponekad boli", yes: "Ruka boli" },
@@ -366,6 +395,7 @@ const T = {
    ============================================================ */
 const QUESTIONS = [
   { id: "level",  values: [1, 2, 3, 4] },
+  { id: "gender", values: ["male", "female", "any"] },
   { id: "style",  values: ["attack", "defense", "allround"] },
   { id: "side",   values: ["left", "right", "any"] },
   { id: "pain",   values: ["no", "sometimes", "yes"] },
@@ -385,12 +415,14 @@ function weightsFor(a) {
   if (a.pain === "sometimes") w.comfort += 1;
   if (a.pain === "yes") w.comfort += 2.5;
   if (a.weight === "light") w.maneuver += 1;
+  if (a.gender === "female") { w.maneuver += .5; w.comfort += .5; }
   return w;
 }
 function passes(r, a, offer, checkBudget) {
   if (!offer || !offer.inStock) return false;
   if (checkBudget && offer.priceRsd > a.budget * 1.1) return false;
   if (r.minLevel > a.level + 1) return false;
+  if (a.gender === "male" && r.forWomen) return false;
   if (a.pain === "yes" && (r.core === "hard" || (r.balance === "high" && avgW(r) > 370))) return false;
   return true;
 }
@@ -405,6 +437,7 @@ function scoreRacket(r, a) {
   if (a.weight === "light" && avgW(r) > 365) s -= 8;
   if (a.weight === "heavy" && avgW(r) < 360) s -= 5;
   if (a.pain === "sometimes" && r.core === "hard") s -= 8;
+  if (a.gender === "female" && r.forWomen) s += 4;
   return Math.max(0, Math.min(100, Math.round(s)));
 }
 function findRackets(a, n = 3) {
@@ -505,11 +538,61 @@ document.addEventListener("error", e => {
     img.parentNode.innerHTML = `${silhouette(img.dataset.shape)}<span class="soon">${esc(T[lang].photoSoon)}</span>`;
 }, true);
 
+/* Up to 3 personal reasons tied to the user's answers. */
+function reasons(m, a, L) {
+  const r = m.racket, x = r.ratings, rs = L.rs, out = [];
+  const add = (cond, text) => { if (cond && out.length < 3 && !out.includes(text)) out.push(text); };
+  add(a.gender === "female" && r.forWomen, rs.women);
+  add(a.pain !== "no" && r.core === "soft", rs.arm);
+  add(a.pain !== "no" && r.core === "medium", rs.armMed);
+  add(a.style === "attack" && x.power >= 7, rs.attack(x.power));
+  add(a.style === "defense" && x.control >= 7, rs.defense(x.control));
+  add(a.style === "allround" && Math.abs(x.power - x.control) <= 2, rs.allround);
+  add(a.level <= 2 && x.sweetSpot >= 6, rs.forgiving(x.sweetSpot));
+  add(a.side === "left" && a.style !== "attack" && x.power >= 7, rs.left(x.power));
+  add(a.side === "right" && a.style !== "defense" && x.control >= 7, rs.right(x.control));
+  add(a.weight === "light" && avgW(r) <= 360, rs.light(`${r.weightG[0]}–${r.weightG[1]}`));
+  add(a.weight === "heavy" && avgW(r) >= 365, rs.heavy);
+  add(a.core !== "any" && a.core === r.core, rs.core);
+  add(a.budget !== Infinity && m.offer.priceRsd <= a.budget * .7, rs.cheap);
+  add(x.maneuver >= 7, rs.agile(x.maneuver));
+  return out;
+}
+
+/* Shareable link: ?r=level.gender.style.side.pain.weight.core.budget */
+function encodeAnswers(a) { return QUESTIONS.map(q => q.values.indexOf(a[q.id])).join(""); }
+function decodeAnswers(code) {
+  if (!/^\d+$/.test(code || "") || code.length !== QUESTIONS.length) return null;
+  const a = {};
+  for (let i = 0; i < QUESTIONS.length; i++) {
+    const v = QUESTIONS[i].values[+code[i]];
+    if (v === undefined) return null;
+    a[QUESTIONS[i].id] = v;
+  }
+  return a;
+}
+function resultUrl() {
+  const u = new URL(location.href);
+  u.search = ""; u.hash = "";
+  u.searchParams.set("r", encodeAnswers(answers)); u.searchParams.set("lang", lang);
+  return u.toString();
+}
+function toast(text) {
+  const t = $("#toast"); t.textContent = text; t.hidden = false;
+  clearTimeout(toast.timer); toast.timer = setTimeout(() => { t.hidden = true; }, 2200);
+}
+async function shareResult() {
+  const url = resultUrl();
+  if (navigator.share) { try { await navigator.share({ title: T[lang].shareText, url }); return; } catch (e) { if (e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(url); toast(T[lang].copied); } catch { prompt(T[lang].copied, url); }
+}
+
 async function renderResults() {
   await dataReady;
   const L = T[lang], a = answers;
   const c = L.chip;
-  $("#profile").innerHTML = [c.level[a.level - 1], c.style[a.style], c.side[a.side], c.pain[a.pain], c.weight[a.weight], c.core[a.core], c.budget(a.budget)]
+  try { history.replaceState(null, "", resultUrl()); } catch {}
+  $("#profile").innerHTML = [c.level[a.level - 1], c.gender[a.gender], c.style[a.style], c.side[a.side], c.pain[a.pain], c.weight[a.weight], c.core[a.core], c.budget(a.budget)]
     .map(x => `<li>${esc(x)}</li>`).join("");
   const res = findRackets(a);
   if (!res.length) { $("#cards").innerHTML = `<div class="empty">${esc(L.empty)}</div>`; return; }
@@ -534,7 +617,7 @@ async function renderResults() {
         <div class="bars">${Object.keys(L.rating).map(k => `
           <div class="bar"><span>${esc(L.rating[k])}</span><i style="--v:${r.ratings[k]}"></i><b>${r.ratings[k]}</b></div>`).join("")}
         </div>
-        <div class="why"><b>${esc(L.why)}</b>${esc(r.why[lang])}</div>
+        <div class="why"><b>${esc(L.why)}</b>${(() => { const rs = reasons(m, a, L); return rs.length ? `<ul>${rs.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""; })()}<p>${esc(r.why[lang])}</p></div>
         <div class="price">
           <div><span style="color:var(--muted);font-weight:700">${esc(L.from)}</span> <strong>${fmt(m.offer.priceRsd)} RSD</strong>${m.overBudget ? `<div class="over">${esc(L.overBudget)}</div>` : ""}${m.offer.preorder ? `<div class="over">${esc(L.preorder)}</div>` : ""}</div>
           <small>${esc(L.priceNote(date, shop ? shop.name : "", m.offer.shopsCount))}</small>
@@ -548,7 +631,10 @@ async function renderResults() {
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { lang = b.dataset.lang; store.set("lang", lang); applyLang(); }));
 $("#start").addEventListener("click", () => { step = 0; answers = {}; show("quiz"); renderQuestion(); });
 $("#back").addEventListener("click", () => { if (step > 0) { step--; renderQuestion(); } else show("home"); });
-$("#restart").addEventListener("click", () => { step = 0; answers = {}; show("quiz"); renderQuestion(); });
+$("#restart").addEventListener("click", () => { step = 0; answers = {}; try { history.replaceState(null, "", location.pathname); } catch {} show("quiz"); renderQuestion(); });
+$("#share").addEventListener("click", shareResult);
+const shared = decodeAnswers(new URLSearchParams(location.search).get("r"));
+if (shared) { answers = shared; view = "results"; show("results"); }
 applyLang();
 </script>
 </body>

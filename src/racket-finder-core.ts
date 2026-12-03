@@ -23,6 +23,7 @@ export interface Racket {
   why: Record<Lang, string>;
   image?: string; // e.g. img/rackets/<id>.webp
   imageCredit?: string; // photo source, shown on the card
+  forWomen?: boolean; // women's model: hidden for "male", +4 for "female"
   draft?: boolean; // ratings/why not yet reviewed by Vlad
   source?: string; // where specs came from: "padelmanija", "manual"
 }
@@ -48,6 +49,7 @@ export interface Offer {
 
 export interface Answers {
   level: 1 | 2 | 3 | 4;
+  gender: "male" | "female" | "any";
   style: "attack" | "defense" | "allround";
   side: "left" | "right" | "any";
   pain: "no" | "sometimes" | "yes";
@@ -63,6 +65,7 @@ export interface Question {
 
 export const QUESTIONS: Question[] = [
   { id: "level", options: [{ value: 1 }, { value: 2 }, { value: 3 }, { value: 4 }] },
+  { id: "gender", options: [{ value: "male" }, { value: "female" }, { value: "any" }] },
   { id: "style", options: [{ value: "attack" }, { value: "defense" }, { value: "allround" }] },
   { id: "side", options: [{ value: "left" }, { value: "right" }, { value: "any" }] },
   { id: "pain", options: [{ value: "no" }, { value: "sometimes" }, { value: "yes" }] },
@@ -83,6 +86,7 @@ export function weightsFor(a: Answers): Ratings {
   if (a.pain === "sometimes") w.comfort += 1;
   if (a.pain === "yes") w.comfort += 2.5;
   if (a.weight === "light") w.maneuver += 1;
+  if (a.gender === "female") { w.maneuver += 0.5; w.comfort += 0.5; }
   return w;
 }
 
@@ -90,6 +94,7 @@ export function passesHardFilters(r: Racket, a: Answers, offer?: Offer, checkBud
   if (!offer || !offer.inStock) return false;
   if (checkBudget && offer.priceRsd > a.budget * 1.1) return false;
   if (r.minLevel > a.level + 1) return false;
+  if (a.gender === "male" && r.forWomen) return false;
   if (a.pain === "yes" && (r.core === "hard" || (r.balance === "high" && avgWeight(r) > 370))) return false;
   return true;
 }
@@ -107,6 +112,7 @@ export function scoreRacket(r: Racket, a: Answers): number {
   if (a.weight === "light" && avgWeight(r) > 365) score -= 8;
   if (a.weight === "heavy" && avgWeight(r) < 360) score -= 5;
   if (a.pain === "sometimes" && r.core === "hard") score -= 8;
+  if (a.gender === "female" && r.forWomen) score += 4;
 
   return Math.max(0, Math.min(100, Math.round(score)));
 }
